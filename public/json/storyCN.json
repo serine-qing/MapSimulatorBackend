@@ -15451,6 +15451,68 @@
           ]
         },
         {
+          "id": "act1autochess",
+          "episode": "卫戍协议:盟约",
+          "childNodes": [
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m01",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m02",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m03",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m04",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m05",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m06",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m07",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            }
+          ]
+        },
+        {
           "id": "act47side",
           "episode": "未许之地",
           "childNodes": [
@@ -16686,6 +16748,44 @@
               "levelId": "activities/act20mini/level_act20mini_sub-2-1",
               "name": "授信之人",
               "description": "他站在天平的另一端，同样是风险的承担者。他深知，信任不只是出现在赌桌上的筹码。",
+              "hasChallenge": false
+            }
+          ]
+        },
+        {
+          "id": "act2autochess",
+          "episode": "卫戍协议:盟约",
+          "childNodes": [
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act2autochess/level_act2autochess_m01",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act2autochess/level_act2autochess_m02",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act2autochess/level_act2autochess_m03",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act2autochess/level_act2autochess_m04",
+              "name": null,
+              "description": null,
               "hasChallenge": false
             }
           ]
@@ -18625,6 +18725,100 @@
               "challenge": "<@lv.fs>附加条件：</>\\n<圣徒瓦列里奥>生命值和攻击力额外提升且释放【报偿】的间隔缩短"
             }
           ]
+        },
+        {
+          "id": "act55side",
+          "episode": "时间啊，向前！",
+          "childNodes": [
+            {
+              "id": "TL-TR-1",
+              "operation": "TL-TR-1",
+              "levelId": "activities/act55side/level_act55side_tr01",
+              "name": "战争的艺术",
+              "description": "“乌萨斯人的道德在沉默中愈发显得高尚……所谓‘文明’，大抵只是一种妄想，是维多利亚学者用以攻击我们的话语武器。”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-1",
+              "operation": "TL-1",
+              "levelId": "activities/act55side/level_act55side_01",
+              "name": "庸俗的实践",
+              "description": "“乌拉尔裂谷附近交通驿站频繁发生解款车劫案……作案手法与东部几起相似……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-2",
+              "operation": "TL-2",
+              "levelId": "activities/act55side/level_act55side_02",
+              "name": "孑遗的道路",
+              "description": "“……反抗投机者！反抗与腐败军人勾结的一切压迫者……废弃支票回收，进行必要的物资筹集……如有社会捐赠，请联络：■■■■”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-3",
+              "operation": "TL-3",
+              "levelId": "activities/act55side/level_act55side_03",
+              "name": "苦难的历程",
+              "description": "“人的一生……吃两千块冻肉饼，或少吃两千块冻肉饼，并无不同……”\\n<@lv.rem>本次行动中干员部署不受近远程限制</>\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-4",
+              "operation": "TL-4",
+              "levelId": "activities/act55side/level_act55side_04",
+              "name": "刻板的争论",
+              "description": "“舒瓦瑟尔的玫瑰露酒，前所未有的高级品质，比塔曼的红酒更珍贵，比波瓦尔的香槟更纯粹……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-5",
+              "operation": "TL-5",
+              "levelId": "activities/act55side/level_act55side_05",
+              "name": "轰鸣的沉默",
+              "description": "“乌萨斯向来珍惜宝贵的人才，也擅长为他们举行盛大的葬礼……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-6",
+              "operation": "TL-6",
+              "levelId": "activities/act55side/level_act55side_06",
+              "name": "元音的长度",
+              "description": "“从卡西米尔前来访问的客人……问题是这样的：我们需要为乌萨斯的动荡而早做准备吗？……远北事件……马卡洛夫少将回答：夸张的传闻，绝非如此。”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-7",
+              "operation": "TL-7",
+              "levelId": "activities/act55side/level_act55side_07",
+              "name": "滚烫的双眸",
+              "description": "“……谎言，全是谎言！”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-8",
+              "operation": "TL-8",
+              "levelId": "activities/act55side/level_act55side_08",
+              "name": "潮湿的火焰",
+              "description": "“众所周知，乌萨斯的大地上遍布对和平的热爱者和对平等的向往者……为此理想，我们正用尽一切努力……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-9",
+              "operation": "TL-9",
+              "levelId": "activities/act55side/level_act55side_09",
+              "name": "自由的黄昏",
+              "description": "“……一场光荣的战争……取得了辉煌的胜利……人们纷纷走到街上庆祝……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-10",
+              "operation": "TL-10",
+              "levelId": "activities/act55side/level_act55side_10",
+              "name": "活着的重量",
+              "description": "“在苔原上、在田野里再见吧，我的朋友！我要去建设，带着热情和赤诚的心……我们等待着圣骏堡的好消息……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            }
+          ]
         }
       ]
     },
@@ -18892,7 +19086,7 @@
               "operation": "1-5",
               "levelId": "obt/main/level_main_01-05",
               "name": "麻痹",
-              "description": "这次的战场在切尔诺伯格的大道，请至少编入四名近战干员，确保对每条路的敌人进行阻击。",
+              "description": "这次的战场在切尔诺伯格的大道，请至少编入四名近战干员，确保对每条路的敌人进行阻击。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true
             },
             {
@@ -18900,7 +19094,7 @@
               "operation": "突袭1-5",
               "levelId": "obt/main/level_main_01-05",
               "name": "麻痹",
-              "description": "这次的战场在切尔诺伯格的大道，请至少编入四名近战干员，确保对每条路的敌人进行阻击。",
+              "description": "这次的战场在切尔诺伯格的大道，请至少编入四名近战干员，确保对每条路的敌人进行阻击。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true,
               "challenge": "<@lv.fs>附加条件：</>\\n敌方单位的移动速度大幅度提升"
             },
@@ -19002,7 +19196,7 @@
               "operation": "1-12",
               "levelId": "obt/main/level_main_01-12",
               "name": "代价",
-              "description": "W率领她的部队从错综复杂的巷道间发动了进攻。请合理利用地形进行迎击。\\n<@lv.item><震撼装置></>消耗一定部署费用可以开启，伤害并晕眩周围的敌人",
+              "description": "W率领她的部队从错综复杂的巷道间发动了进攻。请合理利用地形进行迎击。\\n<@lv.item><震撼装置></>消耗一定部署费用可以开启，伤害并晕眩周围的敌人\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true
             },
             {
@@ -19010,7 +19204,7 @@
               "operation": "突袭1-12",
               "levelId": "obt/main/level_main_01-12",
               "name": "代价",
-              "description": "W率领她的部队从错综复杂的巷道间发动了进攻。请合理利用地形进行迎击。\\n<@lv.item><震撼装置></>消耗一定部署费用可以开启，伤害并晕眩周围的敌人",
+              "description": "W率领她的部队从错综复杂的巷道间发动了进攻。请合理利用地形进行迎击。\\n<@lv.item><震撼装置></>消耗一定部署费用可以开启，伤害并晕眩周围的敌人\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true,
               "challenge": "<@lv.fs>附加条件：</>\\n医疗职业干员的部署费用加倍"
             }
@@ -19149,7 +19343,7 @@
               "operation": "2-5",
               "levelId": "obt/main/level_main_02-05",
               "name": "高空坠物",
-              "description": "确认到敌方大量的精英术师部队。\\n请考虑对其进行逐个击破。",
+              "description": "确认到敌方大量的精英术师部队。\\n请考虑对其进行逐个击破。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true
             },
             {
@@ -19157,7 +19351,7 @@
               "operation": "突袭2-5",
               "levelId": "obt/main/level_main_02-05",
               "name": "高空坠物",
-              "description": "确认到敌方大量的精英术师部队。\\n请考虑对其进行逐个击破。",
+              "description": "确认到敌方大量的精英术师部队。\\n请考虑对其进行逐个击破。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true,
               "challenge": "<@lv.fs>附加条件：</>\\n近卫和狙击职业干员的部署费用加倍"
             },
@@ -19183,7 +19377,7 @@
               "operation": "2-7",
               "levelId": "obt/main/level_main_02-07",
               "name": "注意卫生",
-              "description": "已在一点和七点方向确认了敌方派遣的新型支援空军，请小心应对。",
+              "description": "已在一点和七点方向确认了敌方派遣的新型支援空军，请小心应对。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true
             },
             {
@@ -19191,7 +19385,7 @@
               "operation": "突袭2-7",
               "levelId": "obt/main/level_main_02-07",
               "name": "注意卫生",
-              "description": "已在一点和七点方向确认了敌方派遣的新型支援空军，请小心应对。",
+              "description": "已在一点和七点方向确认了敌方派遣的新型支援空军，请小心应对。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true,
               "challenge": "<@lv.fs>附加条件：</>\\n敌方远程单位的射程大幅度提升"
             },
@@ -19233,7 +19427,7 @@
               "operation": "2-9",
               "levelId": "obt/main/level_main_02-09",
               "name": "操作暗箱",
-              "description": "本次的战场十分狭小，请确保有足够多的近战干员阻拦敌军。\\n<@lv.item><防空符文></>置于其中的干员会略微减慢攻速，但大幅度提升对空攻击力",
+              "description": "本次的战场十分狭小，请确保有足够多的近战干员阻拦敌军。\\n<@lv.item><防空符文></>置于其中的干员会略微减慢攻速，但大幅度提升对空攻击力\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true
             },
             {
@@ -19241,7 +19435,7 @@
               "operation": "突袭2-9",
               "levelId": "obt/main/level_main_02-09",
               "name": "操作暗箱",
-              "description": "本次的战场十分狭小，请确保有足够多的近战干员阻拦敌军。\\n<@lv.item><防空符文></>置于其中的干员会略微减慢攻速，但大幅度提升对空攻击力",
+              "description": "本次的战场十分狭小，请确保有足够多的近战干员阻拦敌军。\\n<@lv.item><防空符文></>置于其中的干员会略微减慢攻速，但大幅度提升对空攻击力\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true,
               "challenge": "<@lv.fs>附加条件：</>\\n敌方单位的生命值大幅度提升"
             },
@@ -19331,7 +19525,7 @@
               "operation": "3-3",
               "levelId": "obt/main/level_main_03-03",
               "name": "回旋",
-              "description": "装备探测装置的敌方侦查单位可以使草丛的效果失效。\\n请注意提防擅长扰乱作战的敌方头目。\\n<@lv.item><草丛></>部署于其上的干员不会成为敌方远程攻击的目标",
+              "description": "装备探测装置的敌方侦查单位可以使草丛的效果失效。\\n请注意提防擅长扰乱作战的敌方头目。\\n<@lv.item><草丛></>部署于其上的干员不会成为敌方远程攻击的目标\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true
             },
             {
@@ -19339,7 +19533,7 @@
               "operation": "突袭3-3",
               "levelId": "obt/main/level_main_03-03",
               "name": "回旋",
-              "description": "装备探测装置的敌方侦查单位可以使草丛的效果失效。\\n请注意提防擅长扰乱作战的敌方头目。\\n<@lv.item><草丛></>部署于其上的干员不会成为敌方远程攻击的目标",
+              "description": "装备探测装置的敌方侦查单位可以使草丛的效果失效。\\n请注意提防擅长扰乱作战的敌方头目。\\n<@lv.item><草丛></>部署于其上的干员不会成为敌方远程攻击的目标\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
               "hasChallenge": true,
               "challenge": "<@lv.fs>附加条件：</>\\n敌方单位的重量增加一个等级"
             },
@@ -20242,7 +20436,7 @@
               "id": "6-16",
               "operation": "6-16",
               "levelId": "obt/main/level_main_06-14",
-              "name": "黑兔子,白兔子",
+              "name": "黑兔子，白兔子",
               "description": "雪怪小队的指挥官，霜星，展现出了前所未有的可怕实力。我们面对的，正是整合运动最强的战士之一。小心应对她的种种力量，全力战胜她吧！\\n<@lv.item><源石冰晶></>周期性地释放对我方单位施加【寒冷】的范围性寒流",
               "hasChallenge": true
             },
@@ -20250,7 +20444,7 @@
               "id": "6-16CM",
               "operation": "突袭6-16",
               "levelId": "obt/main/level_main_06-14",
-              "name": "黑兔子,白兔子",
+              "name": "黑兔子，白兔子",
               "description": "雪怪小队的指挥官，霜星，展现出了前所未有的可怕实力。我们面对的，正是整合运动最强的战士之一。小心应对她的种种力量，全力战胜她吧！\\n<@lv.item><源石冰晶></>周期性地释放对我方单位施加【寒冷】的范围性寒流",
               "hasChallenge": true,
               "challenge": "<@lv.fs>附加条件：</>\\n禁止使用医疗干员"
@@ -25209,7 +25403,7 @@
           "id": "camp_r_26",
           "operation": "炎国 壬午号水稻田",
           "name": "",
-          "description": "百亩农田，稻谷飘香，亦是农人消除饥荒的梦想。残存的害兽再次来袭，病害行将污染庄稼。请罗德岛施以援手，守护职农们辛苦耕作的成果吧！\\n<@lv.rem><特殊条件>部署费用不会自然回复</>\\n<@lv.item><田地></>根据病害程度使部署其上的干员恢复生命/受到伤害",
+          "description": "百亩农田，稻谷飘香，亦是农人消除饥荒的梦想。残存的害兽再次来袭，病害行将污染庄稼。请罗德岛施以援手，守护职农们辛苦耕作的成果吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><田地></>根据病害程度使部署其上的干员恢复生命/受到伤害",
           "levelId": "obt/campaign/level_camp_r_26",
           "hasChallenge": false
         },

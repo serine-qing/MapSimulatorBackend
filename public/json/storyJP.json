@@ -15451,6 +15451,68 @@
           ]
         },
         {
+          "id": "act1autochess",
+          "episode": "卫戍协议:盟约",
+          "childNodes": [
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m01",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m02",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m03",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m04",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m05",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m06",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act1autochess/level_act1autochess_m07",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            }
+          ]
+        },
+        {
           "id": "act47side",
           "episode": "未许之地",
           "childNodes": [
@@ -16686,6 +16748,44 @@
               "levelId": "activities/act20mini/level_act20mini_sub-2-1",
               "name": "授信之人",
               "description": "他站在天平的另一端，同样是风险的承担者。他深知，信任不只是出现在赌桌上的筹码。",
+              "hasChallenge": false
+            }
+          ]
+        },
+        {
+          "id": "act2autochess",
+          "episode": "卫戍协议:盟约",
+          "childNodes": [
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act2autochess/level_act2autochess_m01",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act2autochess/level_act2autochess_m02",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act2autochess/level_act2autochess_m03",
+              "name": null,
+              "description": null,
+              "hasChallenge": false
+            },
+            {
+              "id": null,
+              "operation": null,
+              "levelId": "activities/act2autochess/level_act2autochess_m04",
+              "name": null,
+              "description": null,
               "hasChallenge": false
             }
           ]
@@ -18623,6 +18723,100 @@
               "description": "“我在水下遇到一个岛民姑娘，似乎已经连着十几个小时没上过岸了。她急切地问我有没有看见一枚丢在海里的螺栓，我试着用手势告诉她这不可能找得到，但她全然不管不顾。所以，我掏出那枚我用舌头换来的螺栓，递给了她。”\\n<@lv.item><塑能砖></>上部署我方干员时发出“能量束”\\n<@lv.item><能量束></>围成封闭图形时形成“塑能力场”\\n<@lv.item><基质合成台></>开启可以生成数个塑能基质",
               "hasChallenge": true,
               "challenge": "<@lv.fs>附加条件：</>\\n<圣徒瓦列里奥>生命值和攻击力额外提升且释放【报偿】的间隔缩短"
+            }
+          ]
+        },
+        {
+          "id": "act55side",
+          "episode": "时间啊，向前！",
+          "childNodes": [
+            {
+              "id": "TL-TR-1",
+              "operation": "TL-TR-1",
+              "levelId": "activities/act55side/level_act55side_tr01",
+              "name": "战争的艺术",
+              "description": "“乌萨斯人的道德在沉默中愈发显得高尚……所谓‘文明’，大抵只是一种妄想，是维多利亚学者用以攻击我们的话语武器。”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-1",
+              "operation": "TL-1",
+              "levelId": "activities/act55side/level_act55side_01",
+              "name": "庸俗的实践",
+              "description": "“乌拉尔裂谷附近交通驿站频繁发生解款车劫案……作案手法与东部几起相似……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-2",
+              "operation": "TL-2",
+              "levelId": "activities/act55side/level_act55side_02",
+              "name": "孑遗的道路",
+              "description": "“……反抗投机者！反抗与腐败军人勾结的一切压迫者……废弃支票回收，进行必要的物资筹集……如有社会捐赠，请联络：■■■■”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-3",
+              "operation": "TL-3",
+              "levelId": "activities/act55side/level_act55side_03",
+              "name": "苦难的历程",
+              "description": "“人的一生……吃两千块冻肉饼，或少吃两千块冻肉饼，并无不同……”\\n<@lv.rem>本次行动中干员部署不受近远程限制</>\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-4",
+              "operation": "TL-4",
+              "levelId": "activities/act55side/level_act55side_04",
+              "name": "刻板的争论",
+              "description": "“舒瓦瑟尔的玫瑰露酒，前所未有的高级品质，比塔曼的红酒更珍贵，比波瓦尔的香槟更纯粹……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-5",
+              "operation": "TL-5",
+              "levelId": "activities/act55side/level_act55side_05",
+              "name": "轰鸣的沉默",
+              "description": "“乌萨斯向来珍惜宝贵的人才，也擅长为他们举行盛大的葬礼……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-6",
+              "operation": "TL-6",
+              "levelId": "activities/act55side/level_act55side_06",
+              "name": "元音的长度",
+              "description": "“从卡西米尔前来访问的客人……问题是这样的：我们需要为乌萨斯的动荡而早做准备吗？……远北事件……马卡洛夫少将回答：夸张的传闻，绝非如此。”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-7",
+              "operation": "TL-7",
+              "levelId": "activities/act55side/level_act55side_07",
+              "name": "滚烫的双眸",
+              "description": "“……谎言，全是谎言！”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-8",
+              "operation": "TL-8",
+              "levelId": "activities/act55side/level_act55side_08",
+              "name": "潮湿的火焰",
+              "description": "“众所周知，乌萨斯的大地上遍布对和平的热爱者和对平等的向往者……为此理想，我们正用尽一切努力……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-9",
+              "operation": "TL-9",
+              "levelId": "activities/act55side/level_act55side_09",
+              "name": "自由的黄昏",
+              "description": "“……一场光荣的战争……取得了辉煌的胜利……人们纷纷走到街上庆祝……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
+            },
+            {
+              "id": "TL-10",
+              "operation": "TL-10",
+              "levelId": "activities/act55side/level_act55side_10",
+              "name": "活着的重量",
+              "description": "“在苔原上、在田野里再见吧，我的朋友！我要去建设，带着热情和赤诚的心……我们等待着圣骏堡的好消息……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": false
             }
           ]
         }
