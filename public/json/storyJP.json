@@ -18817,6 +18817,210 @@
               "name": "活着的重量",
               "description": "“在苔原上、在田野里再见吧，我的朋友！我要去建设，带着热情和赤诚的心……我们等待着圣骏堡的好消息……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
               "hasChallenge": false
+            },
+            {
+              "id": "TL-EX-1",
+              "operation": "TL-EX-1",
+              "levelId": "activities/act55side/level_act55side_ex01",
+              "name": "致我的陛下……",
+              "description": "您不会看到这封信，不会记得我们的争执，也不会记得自己痛苦的指控……但请您相信，我们一定会找到那个能拯救乌萨斯，也拯救您的办法……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-EX-1CM",
+              "operation": "突袭TL-EX-1",
+              "levelId": "activities/act55side/level_act55side_ex01",
+              "name": "致我的陛下……",
+              "description": "您不会看到这封信，不会记得我们的争执，也不会记得自己痛苦的指控……但请您相信，我们一定会找到那个能拯救乌萨斯，也拯救您的办法……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n<自爆榴弹>数量减少"
+            },
+            {
+              "id": "TL-EX-2",
+              "operation": "TL-EX-2",
+              "levelId": "activities/act55side/level_act55side_ex02",
+              "name": "致拉·尼·苏沃林",
+              "description": "……看吧，它摧毁不了我们顽强的、巨人一般的人民，一点儿也不！在给你写信的同时，我已寄信给东部的工厂，要他们将整合运动在中央区的战事记录全部付印出版……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-EX-2CM",
+              "operation": "突袭TL-EX-2",
+              "levelId": "activities/act55side/level_act55side_ex02",
+              "name": "致拉·尼·苏沃林",
+              "description": "……看吧，它摧毁不了我们顽强的、巨人一般的人民，一点儿也不！在给你写信的同时，我已寄信给东部的工厂，要他们将整合运动在中央区的战事记录全部付印出版……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n卸石囚犯的攻击力提升"
+            },
+            {
+              "id": "TL-EX-3",
+              "operation": "TL-EX-3",
+              "levelId": "activities/act55side/level_act55side_ex03",
+              "name": "致马特维",
+              "description": "……说真的，学长，有时候我觉得自己还在那所学校里，同彼得拉设夫斯基小组坐在一起，聊那些书籍与戏剧，讲我们幼稚的理想……唯一幸运的是，这理想似乎最终还是跌跌撞撞地成熟了。真希望你也能……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-EX-3CM",
+              "operation": "突袭TL-EX-3",
+              "levelId": "activities/act55side/level_act55side_ex03",
+              "name": "致马特维",
+              "description": "……说真的，学长，有时候我觉得自己还在那所学校里，同彼得拉设夫斯基小组坐在一起，聊那些书籍与戏剧，讲我们幼稚的理想……唯一幸运的是，这理想似乎最终还是跌跌撞撞地成熟了。真希望你也能……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n<自爆榴弹>费用增加"
+            },
+            {
+              "id": "TL-EX-4",
+              "operation": "TL-EX-4",
+              "levelId": "activities/act55side/level_act55side_ex04",
+              "name": "致谢尔戈·卡拉泽",
+              "description": "谢尔戈！你冷心冷情，不回复我的来信，我却要继续写给你……听说仗打完了，我准备动身回圣骏堡去，如果在我到香料市场之前，你都没有回复，那我就把你那些没用的纸，全都塞进你只对外人喋喋不休的嘴巴里……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-EX-4CM",
+              "operation": "突袭TL-EX-4",
+              "levelId": "activities/act55side/level_act55side_ex04",
+              "name": "致谢尔戈·卡拉泽",
+              "description": "谢尔戈！你冷心冷情，不回复我的来信，我却要继续写给你……听说仗打完了，我准备动身回圣骏堡去，如果在我到香料市场之前，你都没有回复，那我就把你那些没用的纸，全都塞进你只对外人喋喋不休的嘴巴里……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n<自爆榴弹>数量减少"
+            },
+            {
+              "id": "TL-EX-5",
+              "operation": "TL-EX-5",
+              "levelId": "activities/act55side/level_act55side_ex05",
+              "name": "致雷尔金",
+              "description": "……我学的字还不多，急着想感谢你，感谢你……如果没有你，我们可能还是被压住的……你踢翻压住我们的人，你让我们看见光。面对坏人，你也总和我们一起……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-EX-5CM",
+              "operation": "突袭TL-EX-5",
+              "levelId": "activities/act55side/level_act55side_ex05",
+              "name": "致雷尔金",
+              "description": "……我学的字还不多，急着想感谢你，感谢你……如果没有你，我们可能还是被压住的……你踢翻压住我们的人，你让我们看见光。面对坏人，你也总和我们一起……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n场上出现额外的<暗阱>"
+            },
+            {
+              "id": "TL-EX-6",
+              "operation": "TL-EX-6",
+              "levelId": "activities/act55side/level_act55side_ex06",
+              "name": "致雷德先生",
+              "description": "……我还听说，你们终于在乌萨斯和卡西米尔交界的地方，有了一个落脚处，一个“小农庄”……这封信，还有包裹里的抑制剂和磨刀石，都是托罗德岛的医生带过去的。希望你们一切顺利……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\\n<@lv.item><活性源石></>部署于其上的我军和经过的敌军持续受到伤害，但攻击力和攻速大幅度提升",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-EX-6CM",
+              "operation": "突袭TL-EX-6",
+              "levelId": "activities/act55side/level_act55side_ex06",
+              "name": "致雷德先生",
+              "description": "……我还听说，你们终于在乌萨斯和卡西米尔交界的地方，有了一个落脚处，一个“小农庄”……这封信，还有包裹里的抑制剂和磨刀石，都是托罗德岛的医生带过去的。希望你们一切顺利……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\\n<@lv.item><活性源石></>部署于其上的我军和经过的敌军持续受到伤害，但攻击力和攻速大幅度提升",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n敌人生命值与防御力额外提升"
+            },
+            {
+              "id": "TL-EX-7",
+              "operation": "TL-EX-7",
+              "levelId": "activities/act55side/level_act55side_ex07",
+              "name": "致瓦伊凡小姑娘",
+              "description": "……一个会写字的学生路过我们这儿，说要去圣骏堡。我用两块面包换来她帮我写这封信，到头来又不知道该说些什么了……苔麦又熟一季了，年轻的姑娘们，你们还会回来吗？\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-EX-7CM",
+              "operation": "突袭TL-EX-7",
+              "levelId": "activities/act55side/level_act55side_ex07",
+              "name": "致瓦伊凡小姑娘",
+              "description": "……一个会写字的学生路过我们这儿，说要去圣骏堡。我用两块面包换来她帮我写这封信，到头来又不知道该说些什么了……苔麦又熟一季了，年轻的姑娘们，你们还会回来吗？\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n场上出现额外的<暗阱>"
+            },
+            {
+              "id": "TL-EX-8",
+              "operation": "TL-EX-8",
+              "levelId": "activities/act55side/level_act55side_ex08",
+              "name": "致……",
+              "description": "我该写些什么？不是斗士，也不是罪犯，仅作为一个人而言……我该写些什么，又向谁致意？一切言辞都是轻率的……我会用我的余生，去践行……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-EX-8CM",
+              "operation": "突袭TL-EX-8",
+              "levelId": "activities/act55side/level_act55side_ex08",
+              "name": "致……",
+              "description": "我该写些什么？不是斗士，也不是罪犯，仅作为一个人而言……我该写些什么，又向谁致意？一切言辞都是轻率的……我会用我的余生，去践行……\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n不死的黑蛇与最后的圣愚基础属性提升，更频繁的使用技能，各自技能的效果增强"
+            },
+            {
+              "id": "TL-S-1",
+              "operation": "TL-S-1",
+              "levelId": "activities/act55side/level_act55side_sub-1-1",
+              "name": "雪辙",
+              "description": "浅淡的痕迹，甚至不会没过脚踝，但走上去还是有可能摔跤。\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-S-1CM",
+              "operation": "突袭TL-S-1",
+              "levelId": "activities/act55side/level_act55side_sub-1-1",
+              "name": "雪辙",
+              "description": "浅淡的痕迹，甚至不会没过脚踝，但走上去还是有可能摔跤。\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n敌人的移动速度与攻击速度提升"
+            },
+            {
+              "id": "TL-S-2",
+              "operation": "TL-S-2",
+              "levelId": "activities/act55side/level_act55side_sub-1-2",
+              "name": "霜解",
+              "description": "冰冷的感觉，落在头顶上比咖啡更醒神，比薄荷糖更自然。\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-S-2CM",
+              "operation": "突袭TL-S-2",
+              "levelId": "activities/act55side/level_act55side_sub-1-2",
+              "name": "霜解",
+              "description": "冰冷的感觉，落在头顶上比咖啡更醒神，比薄荷糖更自然。\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n场上4个位置不可部署"
+            },
+            {
+              "id": "TL-S-3",
+              "operation": "TL-S-3",
+              "levelId": "activities/act55side/level_act55side_sub-1-3",
+              "name": "日暖",
+              "description": "明确的信号，天亮的时间更长了，日光的温度也更高了。\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-S-3CM",
+              "operation": "突袭TL-S-3",
+              "levelId": "activities/act55side/level_act55side_sub-1-3",
+              "name": "日暖",
+              "description": "明确的信号，天亮的时间更长了，日光的温度也更高了。\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n出现额外的敌人"
+            },
+            {
+              "id": "TL-S-4",
+              "operation": "TL-S-4",
+              "levelId": "activities/act55side/level_act55side_sub-1-4",
+              "name": "汛潮",
+              "description": "喧哗的声音，河流解冻了，万物都是如此。\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\\n不死的黑蛇与最后的圣愚最大生命值提升并会更频繁的使用【死意的直叩】与【丧亡的赐告】",
+              "hasChallenge": true
+            },
+            {
+              "id": "TL-S-4CM",
+              "operation": "突袭TL-S-4",
+              "levelId": "activities/act55side/level_act55side_sub-1-4",
+              "name": "汛潮",
+              "description": "喧哗的声音，河流解冻了，万物都是如此。\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\\n不死的黑蛇与最后的圣愚最大生命值提升并会更频繁的使用【死意的直叩】与【丧亡的赐告】",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n部分敌人初始位置变化以及场上出现额外的<暗阱>"
             }
           ]
         }
