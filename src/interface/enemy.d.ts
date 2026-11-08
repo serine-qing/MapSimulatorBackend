@@ -27,6 +27,7 @@ interface LocalEnemyData extends EnemyData{
   abilityList: any,        //能力描述列表
   description: string,
   damageType: DamageType[],  // 伤害类型
+  nearFly: boolean,          //出生即<近地悬浮>（按CN能力文本正则判定，语言无关）
 }
 
 type DamageType = "PHYSIC" | "MAGIC" | "NO_DAMAGE";
