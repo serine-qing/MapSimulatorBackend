@@ -19023,6 +19023,84 @@
               "challenge": "<@lv.fs>附加条件：</>\\n部分敌人初始位置变化以及场上出现额外的<暗阱>"
             }
           ]
+        },
+        {
+          "id": "act56side",
+          "episode": "星星不愿入睡",
+          "childNodes": [
+            {
+              "id": "DS-TR-1",
+              "operation": "DS-TR-1",
+              "levelId": "activities/act56side/level_act56side_tr01",
+              "name": "幻想集",
+              "description": "所有的美好与快乐、所有的不可思议与天马行空，都可以在忘忧乡找到。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": false
+            },
+            {
+              "id": "DS-1",
+              "operation": "DS-1",
+              "levelId": "activities/act56side/level_act56side_01",
+              "name": "小仙女",
+              "description": "小妖精将他们的魔法教给了小仙女，叫她去帮助所有哭泣的孩子，带走每一滴眼泪。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": false
+            },
+            {
+              "id": "DS-2",
+              "operation": "DS-2",
+              "levelId": "activities/act56side/level_act56side_02",
+              "name": "藏宝屋",
+              "description": "嘘！每个孩子都有自己的秘密，这里大人禁止入内。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": false
+            },
+            {
+              "id": "DS-3",
+              "operation": "DS-3",
+              "levelId": "activities/act56side/level_act56side_03",
+              "name": "兔子洞",
+              "description": "沿着林荫下的放学路寻找那秘密的入口吧，它连接着另一片天地。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": false
+            },
+            {
+              "id": "DS-4",
+              "operation": "DS-4",
+              "levelId": "activities/act56side/level_act56side_04",
+              "name": "忘忧乡",
+              "description": "这里没有老师，没有作业，没有父母的争吵，也没有对未来的忧虑。这里是独属于他们的国度。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": false
+            },
+            {
+              "id": "DS-5",
+              "operation": "DS-5",
+              "levelId": "activities/act56side/level_act56side_05",
+              "name": "告别日",
+              "description": "长大之后，人们便渐渐忘了做孩子时的感受。他们不再做梦，不再许愿，因为那“不切实际”。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": false
+            },
+            {
+              "id": "DS-6",
+              "operation": "DS-6",
+              "levelId": "activities/act56side/level_act56side_06",
+              "name": "旧回忆",
+              "description": "也许他们没说错。梦与现实总有落差，它会出现在人们始料不及的地方，让你跌个鼻青脸肿。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": false
+            },
+            {
+              "id": "DS-7",
+              "operation": "DS-7",
+              "levelId": "activities/act56side/level_act56side_07",
+              "name": "冒险记",
+              "description": "所以趁早出发吧。趁变成无趣的大人前，趁小仙女和魔法还在身边，趁目之所及的整片天地都还属于你。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": false
+            },
+            {
+              "id": "DS-8",
+              "operation": "DS-8",
+              "levelId": "activities/act56side/level_act56side_08",
+              "name": "奇妙夜",
+              "description": "在那个不可思议的夜晚，他们做了一个梦，梦到他们飞上星空，名为现实的怪物怎么也追不上他们。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": false
+            }
+          ]
         }
       ]
     },
