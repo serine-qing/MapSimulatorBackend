@@ -1,9 +1,11 @@
 //所有活动的id从 gamedata\excel\activity_table.json 获取
 
 import fs from 'fs';
-import 'tsconfig-paths/register'; 
+import 'tsconfig-paths/register';
 import parseStoryJSON from './parseStoryJSON';
 import parseCamp from './parseCamp';
+import { activityTypeName } from '../../database/activityType';
+import { zoneTypeName } from '../../database/zoneType';
 
 import {Stage, Story} from "./story"
 
@@ -201,8 +203,11 @@ const parseZonesData = (storys: Story[] , zones: any[], lang: "CN" | "JP" | "EN"
   let mainIndex = 0;
   //主线
   zones.forEach(zone => {
+    //新版CN数据zone.type是数字枚举（见 database/zoneType.ts），国际服仍是字符串——
+    //zoneTypeName 归一成字符串名后比较，两种格式都成立
+    const zt = zoneTypeName(zone.type);
     if(
-      (zone.type === "MAINLINE" || zone.type === "MAINLINE_ACTIVITY") && 
+      (zt === "MAINLINE" || zt === "MAINLINE_ACTIVITY") &&
       zone.zoneNameSecond
     ){
       if(lang === "CN"){
@@ -233,7 +238,9 @@ const parseBaseData = async () => {
   basicInfoCNArr.forEach(event => {
     let id: string = event.id;
     let name: string = event.name;
-    const type: string = event.type;
+    //新版数据 type 是数字枚举（见 database/activityType.ts），旧版是字符串——
+    //activityTypeName 统一归一成字符串名，下面的字符串比较对两种格式都成立
+    const type: string = activityTypeName(event.type);
     //"isReplicate": 是否是复刻 "hasStage": 是否有关卡
     if( 
       event.hasStage && !event.isReplicate && 
@@ -244,6 +251,7 @@ const parseBaseData = async () => {
       id !== "act38d1" &&
       id !== "act5d1" &&
       !type.includes("MULTIPLAY") &&
+      !type.includes("ACT_DP") &&
       !type.includes("AUTOCHESS") &&
       !id.includes("mainss") && 
       !id.includes("sandbox") &&

@@ -18071,186 +18071,6 @@
           ]
         },
         {
-          "id": "act1dp",
-          "episode": "逐影集趣",
-          "childNodes": [
-            {
-              "id": "DP-TR-1",
-              "operation": "DP-TR-1",
-              "levelId": "activities/act1dp/level_act1dp_tr01",
-              "name": "集结吧绒绒！",
-              "description": "<@dp.level.dis><i>在别处找不到这样的游乐项目！吹开一朵云，看看等待着你的究竟是什么惊喜吧！</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团",
-              "hasChallenge": false
-            },
-            {
-              "id": "DP-1",
-              "operation": "DP-1",
-              "levelId": "activities/act1dp/level_act1dp_01",
-              "name": "入场吧绒绒！",
-              "description": "<@dp.level.dis><i>游乐场的入口已经堵得水泄不通了，把这些云朵吹开，打开一条通往前方的路吧~</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团",
-              "hasChallenge": false
-            },
-            {
-              "id": "DP-2",
-              "operation": "DP-2",
-              "levelId": "activities/act1dp/level_act1dp_02",
-              "name": "选择吧绒绒！",
-              "description": "<@dp.level.dis><i>是去左边的欢乐游行，还是体验右边的精彩呢？两边看起来都很有趣，哎呀，真是让人拿不定主意。</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团",
-              "hasChallenge": false
-            },
-            {
-              "id": "DP-3",
-              "operation": "DP-3",
-              "levelId": "activities/act1dp/level_act1dp_03",
-              "name": "等待吧绒绒！",
-              "description": "<@dp.level.dis><i>距离上一趟过山车结束还有段时间，下一批游客已经挤满了等待区，大家等会可要规规矩矩坐好！</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-              "hasChallenge": false
-            },
-            {
-              "id": "DP-4",
-              "operation": "DP-4",
-              "levelId": "activities/act1dp/level_act1dp_04",
-              "name": "跟上吧绒绒！",
-              "description": "<@dp.level.dis><i>听，是游乐场里导游绒绒的风扇声，看来它已经在指引大家前往下一个游玩点了，记得跟上脚步！</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-              "hasChallenge": false
-            },
-            {
-              "id": "DS-1",
-              "operation": "DS-1",
-              "levelId": "activities/act1dp/level_act1dp_sub-01",
-              "name": "午间休息！",
-              "description": "<@dp.level.dis><i>早上的游玩体验怎么样，感觉到快乐了吗？休息期间，来和熟悉的朋友们玩个小游戏吧。</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><障碍物></>部署以后可以阻挡敌人的行进路线\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-              "hasChallenge": false
-            },
-            {
-              "id": "DP-5",
-              "operation": "DP-5",
-              "levelId": "activities/act1dp/level_act1dp_05",
-              "name": "欢呼吧绒绒！",
-              "description": "<@dp.level.dis><i>下午的重头戏就是舞台表演，看看舞台四周聚集起来的云朵，是不是开始庆幸自己提前到场了呢？</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><障碍物></>部署以后可以阻挡敌人的行进路线",
-              "hasChallenge": false
-            },
-            {
-              "id": "DP-6",
-              "operation": "DP-6",
-              "levelId": "activities/act1dp/level_act1dp_06",
-              "name": "返程吧绒绒！",
-              "description": "<@dp.level.dis><i>马上要到闭园时间了，看好自己的物品，然后有序离场吧，记得在离开前拍一张笑着的纪念照片哦~</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团",
-              "hasChallenge": false
-            },
-            {
-              "id": "DP-EX-1",
-              "operation": "DP-EX-1",
-              "levelId": "activities/act1dp/level_act1dp_ex01",
-              "name": "花车游行秀",
-              "description": "<@dp.level.dis><i>在加入游行队伍的时候可一定要小心。</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><景观喷泉></>站在周围的单位不受蒸汽影响，攻击时可以产生纯白水汽\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-              "hasChallenge": true
-            },
-            {
-              "id": "DP-EX-1CM",
-              "operation": "突袭DP-EX-1",
-              "levelId": "activities/act1dp/level_act1dp_ex01",
-              "name": "花车游行秀",
-              "description": "<@dp.level.dis><i>在加入游行队伍的时候可一定要小心。</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><景观喷泉></>站在周围的单位不受蒸汽影响，攻击时可以产生纯白水汽\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-              "hasChallenge": true,
-              "challenge": "<@dp.level.dis><i>在加入游行队伍的时候可一定要小心。</i></>\\n<@dp.level.raid>附加条件：</>\\n场上不再出现<景观喷泉>"
-            },
-            {
-              "id": "DP-EX-2",
-              "operation": "DP-EX-2",
-              "levelId": "activities/act1dp/level_act1dp_ex02",
-              "name": "人气摄影点",
-              "description": "<@dp.level.dis><i>要不要先看看前面的人都摆了什么拍照姿势呢？</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><草丛></>部署于其上的干员不会成为敌方远程攻击的目标\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-              "hasChallenge": true
-            },
-            {
-              "id": "DP-EX-2CM",
-              "operation": "突袭DP-EX-2",
-              "levelId": "activities/act1dp/level_act1dp_ex02",
-              "name": "人气摄影点",
-              "description": "<@dp.level.dis><i>要不要先看看前面的人都摆了什么拍照姿势呢？</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><草丛></>部署于其上的干员不会成为敌方远程攻击的目标\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-              "hasChallenge": true,
-              "challenge": "<@dp.level.dis><i>要不要先看看前面的人都摆了什么拍照姿势呢？</i></>\\n<@dp.level.raid>附加条件：</>\\n初始出现额外的<温泉“泥石流浪汉”>"
-            },
-            {
-              "id": "DP-EX-3",
-              "operation": "DP-EX-3",
-              "levelId": "activities/act1dp/level_act1dp_ex03",
-              "name": "射击小摊位",
-              "description": "<@dp.level.dis><i>把移动靶设置在空中的话，难度就陡然升高了。</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><干扰装置></>部署后能够使周围的敌方无人机无法攻击、速度大幅度减缓，且无法使用特殊能力",
-              "hasChallenge": true
-            },
-            {
-              "id": "DP-EX-3CM",
-              "operation": "突袭DP-EX-3",
-              "levelId": "activities/act1dp/level_act1dp_ex03",
-              "name": "射击小摊位",
-              "description": "<@dp.level.dis><i>把移动靶设置在空中的话，难度就陡然升高了。</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><干扰装置></>部署后能够使周围的敌方无人机无法攻击、速度大幅度减缓，且无法使用特殊能力",
-              "hasChallenge": true,
-              "challenge": "<@dp.level.dis><i>把移动靶设置在空中的话，难度就陡然升高了。</i></>\\n<@dp.level.raid>附加条件：</>\\n<绒绒云团>中不再出现<干扰装置>"
-            },
-            {
-              "id": "DP-EX-4",
-              "operation": "DP-EX-4",
-              "levelId": "activities/act1dp/level_act1dp_ex04",
-              "name": "密室空走廊",
-              "description": "<@dp.level.dis><i>可怕的东西要追过来咯！</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><芦苇丛></>置于其中的干员获得\"迷彩\"",
-              "hasChallenge": true
-            },
-            {
-              "id": "DP-EX-4CM",
-              "operation": "突袭DP-EX-4",
-              "levelId": "activities/act1dp/level_act1dp_ex04",
-              "name": "密室空走廊",
-              "description": "<@dp.level.dis><i>可怕的东西要追过来咯！</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><芦苇丛></>置于其中的干员获得\"迷彩\"",
-              "hasChallenge": true,
-              "challenge": "<@dp.level.dis><i>可怕的东西要追过来咯！</i></>\\n<@dp.level.raid>附加条件：</>\\n燃烧的芦苇丛造成的法术伤害与灼燃损伤提升"
-            },
-            {
-              "id": "DS-2",
-              "operation": "DS-2",
-              "levelId": "activities/act1dp/level_act1dp_sub-02",
-              "name": "傍晚小憩！",
-              "description": "<@dp.level.dis><i>游玩了这么多有趣的项目，该去休息区买些饮料零食，顺便平复一下心情了。</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-              "hasChallenge": false
-            },
-            {
-              "id": "DP-EX-5",
-              "operation": "DP-EX-5",
-              "levelId": "activities/act1dp/level_act1dp_ex05",
-              "name": "粉丝大比拼",
-              "description": "<@dp.level.dis><i>红蓝两队看起来都有不少人支持，到底哪一方能拿到更多声援票？</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><\"留声机\"></>我方与敌方可夺取控制权，激活后对敌方造成法术伤害，并可治疗友方单位",
-              "hasChallenge": true
-            },
-            {
-              "id": "DP-EX-5CM",
-              "operation": "突袭DP-EX-5",
-              "levelId": "activities/act1dp/level_act1dp_ex05",
-              "name": "粉丝大比拼",
-              "description": "<@dp.level.dis><i>红蓝两队看起来都有不少人支持，到底哪一方能拿到更多声援票？</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><多利大风暴></>点按后直接吹散所有云团\\n<@dp.level.rich><\"留声机\"></>我方与敌方可夺取控制权，激活后对敌方造成法术伤害，并可治疗友方单位",
-              "hasChallenge": true,
-              "challenge": "<@dp.level.dis><i>红蓝两队看起来都有不少人支持，到底哪一方能拿到更多声援票？</i></>\\n<@dp.level.raid>附加条件：</>\\n<风情街“飘游客”>的生命值提升至20倍"
-            },
-            {
-              "id": "DP-EX-6",
-              "operation": "DP-EX-6",
-              "levelId": "activities/act1dp/level_act1dp_ex06",
-              "name": "拥挤停车场",
-              "description": "<@dp.level.dis><i>我们的车停在哪儿了来着，怎么全藏在云里看不见了？</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><草丛></>部署于其上的干员不会成为敌方远程攻击的目标\\n<@dp.level.rich><防空符文></>置于其中的干员会略微减慢攻速，但大幅度提升对空攻击力\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽\\n<@dp.level.rich><特殊环境></><水汽汽水瓶>再部署时间降低",
-              "hasChallenge": true
-            },
-            {
-              "id": "DP-EX-6CM",
-              "operation": "突袭DP-EX-6",
-              "levelId": "activities/act1dp/level_act1dp_ex06",
-              "name": "拥挤停车场",
-              "description": "<@dp.level.dis><i>我们的车停在哪儿了来着，怎么全藏在云里看不见了？</i></>\\n<@dp.level.rich><绒绒云团></>干员与敌人被藏在云团里，点击使其可被攻击\\n<@dp.level.rich><草丛></>部署于其上的干员不会成为敌方远程攻击的目标\\n<@dp.level.rich><防空符文></>置于其中的干员会略微减慢攻速，但大幅度提升对空攻击力\\n<@dp.level.rich><水汽汽水瓶></>被击破时在周围产生纯白水汽\\n<@dp.level.rich><特殊环境></><水汽汽水瓶>再部署时间降低",
-              "hasChallenge": true,
-              "challenge": "<@dp.level.dis><i>我们的车停在哪儿了来着，怎么全藏在云里看不见了？</i></>\\n<@dp.level.raid>附加条件：</>\\n击破<绒绒云团>时获得的部署费用与增加的倒计时减少"
-            }
-          ]
-        },
-        {
           "id": "act3break",
           "episode": "矢量突破#3 拟生态",
           "childNodes": [
@@ -19099,6 +18919,142 @@
               "name": "奇妙夜",
               "description": "在那个不可思议的夜晚，他们做了一个梦，梦到他们飞上星空，名为现实的怪物怎么也追不上他们。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
               "hasChallenge": false
+            },
+            {
+              "id": "DS-EX-1",
+              "operation": "DS-EX-1",
+              "levelId": "activities/act56side/level_act56side_ex01",
+              "name": "坏巫婆",
+              "description": "那个巫婆一生下来，胸口就有一个大洞。她夺走一个又一个孩子的心，只为填补那份空虚。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": true
+            },
+            {
+              "id": "DS-EX-1CM",
+              "operation": "突袭DS-EX-1",
+              "levelId": "activities/act56side/level_act56side_ex01",
+              "name": "坏巫婆",
+              "description": "那个巫婆一生下来，胸口就有一个大洞。她夺走一个又一个孩子的心，只为填补那份空虚。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n出现额外敌人"
+            },
+            {
+              "id": "DS-EX-2",
+              "operation": "DS-EX-2",
+              "levelId": "activities/act56side/level_act56side_ex02",
+              "name": "空心洞",
+              "description": "但没有哪颗心能刚好嵌进那个空洞。气急败坏的她诅咒世上所有的孩子，让他们总有一天也会弄丢自己的心。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": true
+            },
+            {
+              "id": "DS-EX-2CM",
+              "operation": "突袭DS-EX-2",
+              "levelId": "activities/act56side/level_act56side_ex02",
+              "name": "空心洞",
+              "description": "但没有哪颗心能刚好嵌进那个空洞。气急败坏的她诅咒世上所有的孩子，让他们总有一天也会弄丢自己的心。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n不处于“明晰梦域”或“梦境通讯”中的单位技力恢复速度额外降低"
+            },
+            {
+              "id": "DS-EX-3",
+              "operation": "DS-EX-3",
+              "levelId": "activities/act56side/level_act56side_ex03",
+              "name": "红纽扣",
+              "description": "“那可不行！”一枚红纽扣率先跳了出来，“我可不想被弄丢！”它把自己绑在一把小木剑上，决心打败坏巫婆。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": true
+            },
+            {
+              "id": "DS-EX-3CM",
+              "operation": "突袭DS-EX-3",
+              "levelId": "activities/act56side/level_act56side_ex03",
+              "name": "红纽扣",
+              "description": "“那可不行！”一枚红纽扣率先跳了出来，“我可不想被弄丢！”它把自己绑在一把小木剑上，决心打败坏巫婆。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n部分“觉醒道标”消失"
+            },
+            {
+              "id": "DS-EX-4",
+              "operation": "DS-EX-4",
+              "levelId": "activities/act56side/level_act56side_ex04",
+              "name": "硬纸箱",
+              "description": "“这还用你说？”一只硬纸箱随即应和。它把自己折成最坚固的铠甲，就像过去那样为朋友挡下所有不安。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": true
+            },
+            {
+              "id": "DS-EX-4CM",
+              "operation": "突袭DS-EX-4",
+              "levelId": "activities/act56side/level_act56side_ex04",
+              "name": "硬纸箱",
+              "description": "“这还用你说？”一只硬纸箱随即应和。它把自己折成最坚固的铠甲，就像过去那样为朋友挡下所有不安。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n出现额外敌人"
+            },
+            {
+              "id": "DS-EX-5",
+              "operation": "DS-EX-5",
+              "levelId": "activities/act56side/level_act56side_ex05",
+              "name": "碎弹珠",
+              "description": "“那我也去！”一颗碎弹珠也跟了上来。它曾被狠狠摔落，也曾被小心拾回，藏进书桌抽屉的深处。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": true
+            },
+            {
+              "id": "DS-EX-5CM",
+              "operation": "突袭DS-EX-5",
+              "levelId": "activities/act56side/level_act56side_ex05",
+              "name": "碎弹珠",
+              "description": "“那我也去！”一颗碎弹珠也跟了上来。它曾被狠狠摔落，也曾被小心拾回，藏进书桌抽屉的深处。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n部分敌人路线有所不同"
+            },
+            {
+              "id": "DS-EX-6",
+              "operation": "DS-EX-6",
+              "levelId": "activities/act56side/level_act56side_ex06",
+              "name": "厚毛衣",
+              "description": "“我知道还有谁能帮忙！”蹦跳着迎上来的是件厚实的小毛衣。它其实不明白被丢弃的意义，它只是不喜欢离别。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": true
+            },
+            {
+              "id": "DS-EX-6CM",
+              "operation": "突袭DS-EX-6",
+              "levelId": "activities/act56side/level_act56side_ex06",
+              "name": "厚毛衣",
+              "description": "“我知道还有谁能帮忙！”蹦跳着迎上来的是件厚实的小毛衣。它其实不明白被丢弃的意义，它只是不喜欢离别。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n复杂视力表的生命值提升"
+            },
+            {
+              "id": "DS-EX-7",
+              "operation": "DS-EX-7",
+              "levelId": "activities/act56side/level_act56side_ex07",
+              "name": "旧挎包",
+              "description": "“好吧，好吧，既然你们这么说。”那只旧挎包终于松了口。它已被遗忘许久，落满了灰尘。它本已放弃了希望。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": true
+            },
+            {
+              "id": "DS-EX-7CM",
+              "operation": "突袭DS-EX-7",
+              "levelId": "activities/act56side/level_act56side_ex07",
+              "name": "旧挎包",
+              "description": "“好吧，好吧，既然你们这么说。”那只旧挎包终于松了口。它已被遗忘许久，落满了灰尘。它本已放弃了希望。\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n忙碌的萨卡兹巫师召唤敌人时的减伤大幅提升"
+            },
+            {
+              "id": "DS-EX-8",
+              "operation": "DS-EX-8",
+              "levelId": "activities/act56side/level_act56side_ex08",
+              "name": "待继章",
+              "description": "“我们得团结更多同伴。试着回忆一下，有没有什么被你遗忘了的东西？叫它来和我们一起吧！”\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": true
+            },
+            {
+              "id": "DS-EX-8CM",
+              "operation": "突袭DS-EX-8",
+              "levelId": "activities/act56side/level_act56side_ex08",
+              "name": "待继章",
+              "description": "“我们得团结更多同伴。试着回忆一下，有没有什么被你遗忘了的东西？叫它来和我们一起吧！”\\n<@rolv.rem>我方单位的技力恢复速度降低</>\\n<@lv.item><“明晰梦域”></>位于其上的干员获得额外技力恢复，可以发起“梦境通讯”\\n<@lv.item><“觉醒道标”></>在周围生成“明晰梦域”",
+              "hasChallenge": true,
+              "challenge": "<@lv.fs>附加条件：</>\\n“邪恶巫婆”释放【“帮手快快来！”】的间隔缩短"
             }
           ]
         }
@@ -23435,34 +23391,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-3CM",
-              "operation": "险地15-3",
+              "id": "15-3",
+              "operation": "15-3",
               "levelId": "obt/main/level_main_15-02",
               "name": "所谓奇迹",
               "description": "“你周围卷起的云浪将在那幻妙的日光中平息，你将不再被幸福与苦痛所阻碍，直至那不容拒绝的......”\\n<@lv.fs>附加条件：</>\\n敌人的移动速度提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-02_1a",
-                  "runeDesc": "冰镇饮料机的攻击速度大幅提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-02_1b",
-                  "runeDesc": "冰镇饮料机的生命值大幅提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-02_2a",
-                  "runeDesc": "场上出现新的敌人",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-02_2b",
-                  "runeDesc": "战场中有4个位置无法部署我方单位",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-4",
@@ -23473,34 +23407,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-4CM",
-              "operation": "险地15-4",
+              "id": "15-4",
+              "operation": "15-4",
               "levelId": "obt/main/level_main_15-03",
               "name": "深渊之侧",
               "description": "“意图测量深渊之人如何能得知它的深度？答案与性命都悬于同一根绳索之上。”\\n<@lv.fs>附加条件：</>\\n敌人的移动速度提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-03_1a",
-                  "runeDesc": "无忧货运帮手的生命值大幅提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-03_1b",
-                  "runeDesc": "无忧货运帮手的攻击力大幅提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-03_2a",
-                  "runeDesc": "部分地块会长出源石晶簇造成范围伤害",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-03_2b",
-                  "runeDesc": "场上出现新的敌人",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-5",
@@ -23511,34 +23423,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-5CM",
-              "operation": "险地15-5",
+              "id": "15-5",
+              "operation": "15-5",
               "levelId": "obt/main/level_main_15-04",
               "name": "喧哗争端",
               "description": "“万事万物，皆不过是在那无穷无尽的喧嚣之书中被写下的只言片语。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n部分敌人有所不同",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-04_1a",
-                  "runeDesc": "禁止使用狙击和近卫干员",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-04_1b",
-                  "runeDesc": "禁止使用术师和特种干员",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-04_2a",
-                  "runeDesc": "战场中有4个位置无法部署我方单位",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-04_2b",
-                  "runeDesc": "可部署干员数量减少2",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-6",
@@ -23549,34 +23439,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-6CM",
-              "operation": "险地15-6",
+              "id": "15-6",
+              "operation": "15-6",
               "levelId": "obt/main/level_main_15-05",
               "name": "刻骨入髓",
               "description": "“人类对一切都加以防范，无论火灾、暴雨还是严寒，乃至所有能够预想到的情况，却唯独对人类自己......无法提防。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.fs>附加条件：</>\\n内测版自助出餐终端召唤技能冷却时间减少",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-05_1a",
-                  "runeDesc": "可部署干员数量减少2",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-05_1b",
-                  "runeDesc": "我方单位的阻挡数-1",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-05_2a",
-                  "runeDesc": "内测版自助出餐终端召唤技能冷却时间进一步减少",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-05_2b",
-                  "runeDesc": "内测版自助出餐终端和迷茫的修理小助手获得<隐匿>效果",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-7",
@@ -23587,34 +23455,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-7CM",
-              "operation": "险地15-7",
+              "id": "15-7",
+              "operation": "15-7",
               "levelId": "obt/main/level_main_15-06",
               "name": "临界时刻",
               "description": "“探寻可能性的界限只剩唯一的办法，就是越过去，潜入到不可能之中。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.item><活性源石></>部署于其上的我军和经过的敌军持续受到伤害，但攻击力和攻速大幅度提升\\n<@lv.fs>附加条件：</>\\n内测版自助出餐终端召唤技能冷却时间减少",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-06_1a",
-                  "runeDesc": "活性源石提高攻击力的效果翻倍",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-06_1b",
-                  "runeDesc": "先锋干员、重装干员、近卫干员和特种干员的再部署时间大幅增加",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-06_2a",
-                  "runeDesc": "我方单位生命值在50%以下时受到的伤害增加",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-06_2b",
-                  "runeDesc": "场上出现新的敌人",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-8",
@@ -23625,34 +23471,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-8CM",
-              "operation": "险地15-8",
+              "id": "15-8",
+              "operation": "15-8",
               "levelId": "obt/main/level_main_15-07",
               "name": "破碎回响",
               "description": "“如果背叛是意识主动参与的决策，那又是什么令你坠入深渊？是怎样飘渺的一种希望，引诱着你踏向毁灭？”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n稳定态萨卡兹术师结晶的防御力大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-07_1a",
-                  "runeDesc": "部分敌人有所不同",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-07_1b",
-                  "runeDesc": "冰镇饮料机的攻击范围扩大",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-07_2a",
-                  "runeDesc": "我方单位的部署费用+3",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-07_2b",
-                  "runeDesc": "我方单位的再部署时间大幅增加",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-9",
@@ -23663,34 +23487,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-9CM",
-              "operation": "险地15-9",
+              "id": "15-9",
+              "operation": "15-9",
               "levelId": "obt/main/level_main_15-08",
               "name": "减压症候",
               "description": "“我醒来是为了眠去，并将我的清醒放缓。我在我不能畏惧的事物上感受命运。我以我必须踏上的旅途认识一切。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.fs>附加条件：</>\\n战场中有4个位置无法部署我方单位",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-08_1a",
-                  "runeDesc": "失控的修理小助手移动速度增加",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-08_1b",
-                  "runeDesc": "失控的修理小助手防御力增加",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-08_2a",
-                  "runeDesc": "狙击干员的部署费用提升至2倍",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-08_2b",
-                  "runeDesc": "术师干员的部署费用提升至2倍",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-10",
@@ -23701,34 +23503,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-10CM",
-              "operation": "险地15-10",
+              "id": "15-10",
+              "operation": "15-10",
               "levelId": "obt/main/level_main_15-09",
               "name": "隔离净空",
               "description": "“经验，理论，现象。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n敌人的防御力大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-09_1a",
-                  "runeDesc": "禁止使用近卫干员",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-09_1b",
-                  "runeDesc": "PRTS将部署额外的弱化节点",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-09_2a",
-                  "runeDesc": "稳定态萨卡兹术师结晶周围没有其他敌人时攻击力提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-09_2b",
-                  "runeDesc": "稳定态萨卡兹术师结晶封锁费用回复的时间增加",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-11",
@@ -23739,34 +23519,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-11CM",
-              "operation": "险地15-11",
+              "id": "15-11",
+              "operation": "15-11",
               "levelId": "obt/main/level_main_15-10",
               "name": "一段长梦将醒",
               "description": "“此后将无人不是我，抑或无一人是我。我将是你，而你并不自知。你窥见的梦将是我的清醒。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n部署费用的回复速度降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-10_1a",
-                  "runeDesc": "战场中有4个位置无法部署我方单位",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-10_1b",
-                  "runeDesc": "场上出现新的敌人",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-10_2a",
-                  "runeDesc": "近卫和重装干员的部署费用提升至2倍",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-10_2b",
-                  "runeDesc": "狙击和术师干员的部署费用提升至2倍",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-12",
@@ -23777,34 +23535,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-12CM",
-              "operation": "险地15-12",
+              "id": "15-12",
+              "operation": "15-12",
               "levelId": "obt/main/level_main_15-11",
               "name": "目击众神死亡的荒原",
               "description": "“片刻之后，所有物质的构成仍在，但一切真实的本质都会死去，被淹没在黑暗的疯狂中。无数个文明已经消失，它们留下的涟漪仍在坠落，将一切压碎、埋葬、湮灭。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n部分敌人有所不同",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-11_1a",
-                  "runeDesc": "禁止使用狙击干员",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-11_1b",
-                  "runeDesc": "“寒灾回响”的攻击范围扩大",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-11_2a",
-                  "runeDesc": "我方单位的阻挡数-1",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-11_2b",
-                  "runeDesc": "“寒灾回响”获得缓慢回复生命效果",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-13",
@@ -23815,34 +23551,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-13CM",
-              "operation": "险地15-13",
+              "id": "15-13",
+              "operation": "15-13",
               "levelId": "obt/main/level_main_15-12",
               "name": "成为你的眼睛",
               "description": "“......如同手背上的羽毛，阳光中的灰尘和角落里的记忆......”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n我方单位的攻击力降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-12_1a",
-                  "runeDesc": "战场中有2个地面位置无法部署我方单位",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-12_1b",
-                  "runeDesc": "战场中有2个高台位置无法部署我方单位",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-12_2a",
-                  "runeDesc": "固化源石巨像的生命值提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-12_2b",
-                  "runeDesc": "场上出现新的敌人",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-14",
@@ -23853,34 +23567,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-14CM",
-              "operation": "险地15-14",
+              "id": "15-14",
+              "operation": "15-14",
               "levelId": "obt/main/level_main_15-13",
               "name": "在尘或血中",
               "description": "“即使知道一切，也未必能改变一切......”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n部分地块会长出源石晶簇造成范围伤害",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-13_1a",
-                  "runeDesc": "源石晶簇长出的间隔时间缩短",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-13_1b",
-                  "runeDesc": "源石晶簇爆炸造成的伤害增加",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-13_2a",
-                  "runeDesc": "“寒灾回响”的攻击速度提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-13_2b",
-                  "runeDesc": "敌人周围没有其他敌人时攻击力提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-15",
@@ -23891,34 +23583,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-15CM",
-              "operation": "险地15-15",
+              "id": "15-15",
+              "operation": "15-15",
               "levelId": "obt/main/level_main_15-14",
               "name": "拒绝哀悼",
               "description": "“即使没有人能理解，我们也必须要这样走下去。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.fs>附加条件：</>\\n部分敌人有所不同",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-14_1a",
-                  "runeDesc": "转译基底·β变形需要的攻击次数增加",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-14_1b",
-                  "runeDesc": "转译基底·β变形后的攻击速度提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-14_2a",
-                  "runeDesc": "战场中有2个地面位置无法部署我方单位",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-14_2b",
-                  "runeDesc": "战场中有2个高台位置无法部署我方单位",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-17",
@@ -23929,34 +23599,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-17CM",
-              "operation": "险地15-17",
+              "id": "15-17",
+              "operation": "15-17",
               "levelId": "obt/main/level_main_15-15",
               "name": "“她”",
               "description": "“谁此刻无处藏身，就不必寻觅居所。谁此刻孤独，就将永远孤独。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.rem>本次行动中远程干员可部署于近战位</>\\n<@lv.fs>附加条件：</>\\n敌人的攻击力大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-15_1a",
-                  "runeDesc": "部署费用的回复速度降低",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-15_1b",
-                  "runeDesc": "可部署干员数量减少3",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-15_2a",
-                  "runeDesc": "PRTS部署的“寒灾回响”位置改变",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-15_2b",
-                  "runeDesc": "转译基底·β攻击生命值低于50%的目标时伤害提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-18",
@@ -23967,34 +23615,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-18CM",
-              "operation": "险地15-18",
+              "id": "15-18",
+              "operation": "15-18",
               "levelId": "obt/main/level_main_15-16",
               "name": "从未怀疑，从未远离",
               "description": "“你懂得如何等待。在漫长的岁月中，你准备着一朵花蕾的盛开。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n我方单位的防御力降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-16_1a",
-                  "runeDesc": "转译基底·β的移动速度提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-16_1b",
-                  "runeDesc": "转译基底·β的生命值提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-16_2a",
-                  "runeDesc": "部署费用的回复速度降低",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-16_2b",
-                  "runeDesc": "禁止使用辅助和术师干员",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "15-19",
@@ -24013,34 +23639,12 @@
               "hasChallenge": false
             },
             {
-              "id": "15-20CM",
-              "operation": "险地15-20",
+              "id": "15-20",
+              "operation": "15-20",
               "levelId": "obt/main/level_main_15-18",
               "name": "得以重回",
               "description": "“是时候了，自方解石中绽出花朵。不宁的心再度跳动。现在，是时候了。是时候了。”\\n<@lv.item><侵入式调用></>PRTS会在场上部署敌人或弱化节点，并且会激活弱化节点\\n<@lv.item><弱化节点></>激活后使范围内的对方单位防御力和法术抗性降低\\n<@lv.fs>附加条件：</>\\n敌人的移动速度提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_15-18_1a",
-                  "runeDesc": "狙击和近卫干员的部署费用提升至2倍",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_15-18_1b",
-                  "runeDesc": "术师和特种干员的部署费用提升至2倍",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_15-18_2a",
-                  "runeDesc": "场上出现新的敌人",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_15-18_2b",
-                  "runeDesc": "敌人周围没有其他敌人时攻击力提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "H15-1",
@@ -24089,34 +23693,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-2CM",
-              "operation": "险地16-2",
+              "id": "16-2",
+              "operation": "16-2",
               "levelId": "obt/main/level_main_16-01",
               "name": "晨曦遥远",
               "description": "此处无光可作见证。\\n<@lv.fs>附加条件：</>\\n矿工游击队的生命值下降",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-01_1a",
-                  "runeDesc": "感染者纠察官和感染者高级纠察官生命值提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-01_1b",
-                  "runeDesc": "感染者纠察官和感染者高级纠察官攻击力提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-01_2a",
-                  "runeDesc": "可同时部署单位数-2",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-01_2b",
-                  "runeDesc": "所有我方单位阻挡数-1",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-3",
@@ -24127,34 +23709,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-3CM",
-              "operation": "险地16-3",
+              "id": "16-3",
+              "operation": "16-3",
               "levelId": "obt/main/level_main_16-02",
               "name": "道路以目",
               "description": "生活是沼泽，唯有陷落，陷落，直到被吞没！\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.item><阻道岩壁></>无法在所处地块部署单位。\\n<@lv.fs>附加条件：</>\\n我方单位再部署时间大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-02_1a",
-                  "runeDesc": "乌萨斯突袭弩手攻击力提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-02_1b",
-                  "runeDesc": "集团军潜行兵生命值提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-02_2a",
-                  "runeDesc": "乌萨斯突袭弩手攻击范围提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-02_2b",
-                  "runeDesc": "出现额外集团军潜行兵",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-4",
@@ -24165,34 +23725,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-4CM",
-              "operation": "险地16-4",
+              "id": "16-4",
+              "operation": "16-4",
               "levelId": "obt/main/level_main_16-03",
               "name": "友人成众",
               "description": "新朋与旧友......总之，先打个招呼吧。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.fs>附加条件：</>\\n远程干员部署费用提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-03_1a",
-                  "runeDesc": "集团军机动弩手攻击速度提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-03_1b",
-                  "runeDesc": "集团军机动弩手攻击力提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-03_2a",
-                  "runeDesc": "我方单位攻击速度下降",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-03_2b",
-                  "runeDesc": "我方单位攻击力下降",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-5",
@@ -24203,34 +23741,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-5CM",
-              "operation": "险地16-5",
+              "id": "16-5",
+              "operation": "16-5",
               "levelId": "obt/main/level_main_16-04",
               "name": "分水岭线",
               "description": "时间到了。选择留下的人必将继续受苦，选择离开的人却也不能免于遭害。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.item><阻道岩壁></>无法在所处地块部署单位。\\n<@lv.fs>附加条件：</>\\n我方单位最大生命值降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-04_1a",
-                  "runeDesc": "所有我方单位部署费用+3",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-04_1b",
-                  "runeDesc": "我方单位再部署时间大幅增加",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-04_2a",
-                  "runeDesc": "集团军轻型火炮攻击速度提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-04_2b",
-                  "runeDesc": "集团军轻型火炮生命值大幅提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-6",
@@ -24241,34 +23757,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-6CM",
-              "operation": "险地16-6",
+              "id": "16-6",
+              "operation": "16-6",
               "levelId": "obt/main/level_main_16-05",
               "name": "痛觉明灭",
               "description": "恐惧常使人迅速做出决策，即使这决策并不总是正确。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.item><阻道岩壁></>无法在所处地块部署单位。\\n<@lv.fs>附加条件：</>\\n我方干员的防御力降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-05_1a",
-                  "runeDesc": "费用自然回复速度下降",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-05_1b",
-                  "runeDesc": "出现额外破城者",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-05_2a",
-                  "runeDesc": "重装干员的部署费用变为3倍",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-05_2b",
-                  "runeDesc": "破城者会更频繁施放技能",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-7",
@@ -24279,34 +23773,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-7CM",
-              "operation": "险地16-7",
+              "id": "16-7",
+              "operation": "16-7",
               "levelId": "obt/main/level_main_16-06",
               "name": "最后欢愉",
               "description": "所有人都知道这快乐不会长久，远非永恒，可是，那又怎样呢？\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.fs>附加条件：</>\\n集团军前线指挥员的生命值大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-06_1a",
-                  "runeDesc": "出现额外集团军潜行兵",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-06_1b",
-                  "runeDesc": "出现额外集团军轻型火炮",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-06_2a",
-                  "runeDesc": "战场左侧4个地面位置变为不可部署",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-06_2b",
-                  "runeDesc": "战场中央4个地面位置变为不可部署",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-8",
@@ -24317,34 +23789,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-8CM",
-              "operation": "险地16-8",
+              "id": "16-8",
+              "operation": "16-8",
               "levelId": "obt/main/level_main_16-07",
               "name": "无处可寻",
               "description": "一堆篝火、一间房屋、一个答案，又或者一份能够为人感知的深爱。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.item><阻道岩壁></>无法在所处地块部署单位。\\n<@lv.fs>附加条件：</>\\n异质源石虫的屏障量大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-07_1a",
-                  "runeDesc": "初始在场地中的异质源石虫会更早行动",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-07_1b",
-                  "runeDesc": "异质源石虫生命值大幅提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-07_2a",
-                  "runeDesc": "我方单位最大生命值下降",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-07_2b",
-                  "runeDesc": "战场中2个地面位置变为不可部署",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-9",
@@ -24363,34 +23813,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-10CM",
-              "operation": "险地16-10",
+              "id": "16-10",
+              "operation": "16-10",
               "levelId": "obt/main/level_main_16-09",
               "name": "哭声渐息",
               "description": "真正令人悲伤的是，悲伤并不能教给我们任何东西。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.fs>附加条件：</>\\n可部署单位上限-2",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-09_1a",
-                  "runeDesc": "异质源石虫的外壳需要矿工游击队更多次的攻击破除",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-09_1b",
-                  "runeDesc": "异质源石虫的外壳反伤效果提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-09_2a",
-                  "runeDesc": "异质裂兽的外壳需要矿工游击队更多次的攻击破除",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-09_2b",
-                  "runeDesc": "集团军幽灵兵变为可以阻挡2名矿工游击队",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-11",
@@ -24401,34 +23829,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-11CM",
-              "operation": "险地16-11",
+              "id": "16-11",
+              "operation": "16-11",
               "levelId": "obt/main/level_main_16-10",
               "name": "来到坟茔",
               "description": "许多失去灵魂的人，在此迎接。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.fs>附加条件：</>\\n出现额外敌人",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-10_1a",
-                  "runeDesc": "异质源石虫的外壳反伤效果提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-10_1b",
-                  "runeDesc": "异质裂兽的外壳额外减少物理与法术伤害",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-10_2a",
-                  "runeDesc": "战场中3个地面位置变为不可部署",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-10_2b",
-                  "runeDesc": "我方单位攻击力下降",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-12",
@@ -24439,34 +23845,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-12CM",
-              "operation": "险地16-12",
+              "id": "16-12",
+              "operation": "16-12",
               "levelId": "obt/main/level_main_16-11",
               "name": "深埋地底",
               "description": "从前，你我创造；而今，你我毁灭。\\n<@lv.fs>附加条件：</>\\n狂躁异质裂兽的生命值大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-11_1a",
-                  "runeDesc": "狂躁异质裂兽攻击力提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-11_1b",
-                  "runeDesc": "狂躁异质裂兽首次逃跑时会强制保留更多比例生命值",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-11_2a",
-                  "runeDesc": "禁止使用狙击和术师干员",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-11_2b",
-                  "runeDesc": "禁止使用重装和医疗干员",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-13",
@@ -24477,34 +23861,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-13CM",
-              "operation": "险地16-13",
+              "id": "16-13",
+              "operation": "16-13",
               "levelId": "obt/main/level_main_16-12",
               "name": "不曾遗忘",
               "description": "不信者说：“信仰是赤手空拳的暴力。”\\n一块失去活性的■■：\\n由<@lv.sp>撤离的矿工</>所携带的一片故土。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.fs>附加条件：</>\\n严重污染设施的生命值大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-12_1a",
-                  "runeDesc": "出现额外集团军盾卫",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-12_1b",
-                  "runeDesc": "可同时部署单位数-2",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-12_2a",
-                  "runeDesc": "出现额外严重污染设施",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-12_2b",
-                  "runeDesc": "“惘核”攻击力大幅提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-14",
@@ -24515,34 +23877,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-14CM",
-              "operation": "险地16-14",
+              "id": "16-14",
+              "operation": "16-14",
               "levelId": "obt/main/level_main_16-13",
               "name": "唯有坦途",
               "description": "你且起来，顺着那路，往南走。别遗忘故土，别回到故土。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.fs>附加条件：</>\\n出现额外集团军中坚盾卫",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-13_1a",
-                  "runeDesc": "集团军幽灵兵生命值提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-13_1b",
-                  "runeDesc": "集团军中坚盾卫生命值提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-13_2a",
-                  "runeDesc": "战场右侧2个高台位置变为不可部署",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-13_2b",
-                  "runeDesc": "异质裂兽·α攻击力提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-15",
@@ -24553,34 +23893,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-15CM",
-              "operation": "险地16-15",
+              "id": "16-15",
+              "operation": "16-15",
               "levelId": "obt/main/level_main_16-14",
               "name": "旷野轰鸣",
               "description": "他们向家园碾去，向亲人碾去，向仇敌碾去；他们在土地上撒盐，将尸身赶进河流中......他们无处不在。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><严重污染设施></>使周围地块弥漫高危污染，无法在其中部署且敌人获得隐匿。\\n<@lv.item><阻道岩壁></>无法在所处地块部署单位。\\n<@lv.fs>附加条件：</>\\n出现额外集团军重型火炮",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-14_1a",
-                  "runeDesc": "费用自然回复速率降低",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-14_1b",
-                  "runeDesc": "战场中3个位置变为不可部署",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-14_2a",
-                  "runeDesc": "集团军重型火炮攻击速度提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-14_2b",
-                  "runeDesc": "异质裂兽·α攻击力提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-16",
@@ -24591,34 +23909,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-16CM",
-              "operation": "险地16-16",
+              "id": "16-16",
+              "operation": "16-16",
               "levelId": "obt/main/level_main_16-15",
               "name": "示我以真",
               "description": "我决不接受彻底的虚构，也决不接受精巧的粉饰。\\n<@lv.item><隐蔽矿道></>激活后切换在此集结的矿工游击队的待命/出击状态。\\n<@lv.item><阻道岩壁></>无法在所处地块部署单位。\\n<@lv.fs>附加条件：</>\\n“惘核”获得隐匿",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-15_1a",
-                  "runeDesc": "狙击、辅助干员部署费用提升至3倍",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-15_1b",
-                  "runeDesc": "特种、术师干员部署费用提升至3倍",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-15_2a",
-                  "runeDesc": "圣愚生命值提升和攻击速度提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-15_2b",
-                  "runeDesc": "出现额外破城者·Ⅱ型",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-17",
@@ -24629,34 +23925,12 @@
               "hasChallenge": false
             },
             {
-              "id": "16-17CM",
-              "operation": "险地16-17",
+              "id": "16-17",
+              "operation": "16-17",
               "levelId": "obt/main/level_main_16-16",
               "name": "力竭声嘶",
               "description": "要听见哀鸣，听见呐喊，听见一切宣告决不忍耐的话语的回音。\\n一盏被遗弃的■■：\\n失落在残破的<@lv.sp>岩壁</>之后。\\n<@lv.item><阻道岩壁></>无法在所处地块部署单位。\\n<@lv.fs>附加条件：</>\\n费用不再自然回复，但初始费用提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_16-16_1a",
-                  "runeDesc": "阻道岩壁生命值大幅提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_16-16_1b",
-                  "runeDesc": "战场中8个地面位置变为不可部署",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_16-16_2a",
-                  "runeDesc": "所有敌人生命值提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_16-16_2b",
-                  "runeDesc": "帝国炮火中枢先兆者等待时间减少",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "16-18",
@@ -24713,34 +23987,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-2CM",
-              "operation": "险地17-2",
+              "id": "17-2",
+              "operation": "17-2",
               "levelId": "obt/main/level_main_17-01",
               "name": "救赎迟来",
               "description": "睁眼，看向日光。直到它灼痛眼睛，直到它向你靠近。\\n<@lv.fs>附加条件：</>\\n我方单位防御力降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-01_1a",
-                  "runeDesc": "实验样本F-009生命值提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-01_1b",
-                  "runeDesc": "实验样本F-009攻击力提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-01_2a",
-                  "runeDesc": "实验样本R-044生命值提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-01_2b",
-                  "runeDesc": "实验样本R-044攻击范围提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-3",
@@ -24751,34 +24003,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-3CM",
-              "operation": "险地17-3",
+              "id": "17-3",
+              "operation": "17-3",
               "levelId": "obt/main/level_main_17-02",
               "name": "良心之刺",
               "description": "不处理便会疼痛，拔出来便会空落。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n我方单位最大生命值降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-02_1a",
-                  "runeDesc": "异种菌生命值提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-02_1b",
-                  "runeDesc": "异种菌充能效率提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-02_2a",
-                  "runeDesc": "异种菌攻击力提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-02_2b",
-                  "runeDesc": "泄漏源攻击力提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-4",
@@ -24789,34 +24019,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-4CM",
-              "operation": "险地17-4",
+              "id": "17-4",
+              "operation": "17-4",
               "levelId": "obt/main/level_main_17-03",
               "name": "沉默众生",
               "description": "举起手中的斧头，却只是无言地割去园中的荨麻。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n我方单位攻击力降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-03_1a",
-                  "runeDesc": "破石草生命值提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-03_1b",
-                  "runeDesc": "破石草防御力提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-03_2a",
-                  "runeDesc": "出现额外的破石草",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-03_2b",
-                  "runeDesc": "破石草的重量增加3个等级",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-5",
@@ -24827,34 +24035,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-5CM",
-              "operation": "险地17-5",
+              "id": "17-5",
+              "operation": "17-5",
               "levelId": "obt/main/level_main_17-04",
               "name": "不过空壳",
               "description": "再听听吧，听那些精妙的言辞，和无需移情的伪饰。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n出现额外敌人",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-04_1a",
-                  "runeDesc": "初始出现额外的泄漏源",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-04_1b",
-                  "runeDesc": "泄漏源攻击力提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-04_2a",
-                  "runeDesc": "实验样本A-000生命值提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-04_2b",
-                  "runeDesc": "狙击和术师干员的部署费用变为3倍",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-6",
@@ -24865,34 +24051,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-6CM",
-              "operation": "险地17-6",
+              "id": "17-6",
+              "operation": "17-6",
               "levelId": "obt/main/level_main_17-05",
               "name": "风波暗涌",
               "description": "水在沸腾，命运在翻滚。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n出现额外泄漏源",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-05_1a",
-                  "runeDesc": "实验样本A-000移动速度提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-05_1b",
-                  "runeDesc": "破石草生命值提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-05_2a",
-                  "runeDesc": "实验样本A-000攻击力提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-05_2b",
-                  "runeDesc": "我方单位阻挡数-1",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-7",
@@ -24903,34 +24067,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-7CM",
-              "operation": "险地17-7",
+              "id": "17-7",
+              "operation": "17-7",
               "levelId": "obt/main/level_main_17-06",
               "name": "理性失衡",
               "description": "它所致的轰塌，只倒向对此一无所知的人们。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n三生花生命值大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-06_1a",
-                  "runeDesc": "初始出现额外三生花",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-06_1b",
-                  "runeDesc": "后续出现额外三生花，且数量更多",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-06_2a",
-                  "runeDesc": "三生花受到泄漏源影响后，受到攻击时造成的伤害提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-06_2b",
-                  "runeDesc": "三生花受到泄漏源影响后，受到攻击时造成的伤害溅射范围提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-8",
@@ -24941,34 +24083,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-8CM",
-              "operation": "险地17-8",
+              "id": "17-8",
+              "operation": "17-8",
               "levelId": "obt/main/level_main_17-07",
               "name": "历史洪流",
               "description": "沉睡者继续沉睡，而站在木板上的人，眺望着远去的故乡。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.item><障碍物></>部署以后可以阻挡敌人的行进路线\\n<@lv.fs>附加条件：</>\\n禁止部署重装干员",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-07_1a",
-                  "runeDesc": "提供的障碍物数量大幅减少",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-07_1b",
-                  "runeDesc": "“希希加”攻击力提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-07_2a",
-                  "runeDesc": "出现额外“希希加”",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-07_2b",
-                  "runeDesc": "“希希加”生命值提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-9",
@@ -24979,34 +24099,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-9CM",
-              "operation": "险地17-9",
+              "id": "17-9",
+              "operation": "17-9",
               "levelId": "obt/main/level_main_17-08",
               "name": "永不祈祷",
               "description": "摘下它。摘下它？摘下它！\\n<@lv.item><活性源石></>部署于其上的我军和经过的敌军持续受到伤害，但攻击力和攻速大幅度提升\\n<@lv.fs>附加条件：</>\\n出现额外的“里霍”",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-08_1a",
-                  "runeDesc": "出现额外三生花",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-08_1b",
-                  "runeDesc": "出现额外“希希加”",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-08_2a",
-                  "runeDesc": "战场下方3个高台位置变为不可部署",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-08_2b",
-                  "runeDesc": "战场中间2个高台位置变为不可部署",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-10",
@@ -25017,34 +24115,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-10CM",
-              "operation": "险地17-10",
+              "id": "17-10",
+              "operation": "17-10",
               "levelId": "obt/main/level_main_17-09",
               "name": "爱的尺度",
               "description": "只需要张开手，便无所不有。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n出现额外“鲁塞尔卡”",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-09_1a",
-                  "runeDesc": "“鲁塞尔卡”移动速度提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-09_1b",
-                  "runeDesc": "“里霍”生命值提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-09_2a",
-                  "runeDesc": "费用自然回复速率降低",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-09_2b",
-                  "runeDesc": "“鲁塞尔卡”攻击力提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-11",
@@ -25055,34 +24131,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-11CM",
-              "operation": "险地17-11",
+              "id": "17-11",
+              "operation": "17-11",
               "levelId": "obt/main/level_main_17-10",
               "name": "孤寂生地",
               "description": "你在狭小的庇护所中默然念道：这不是、不是我的战争。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n我方单位最大生命值降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-10_1a",
-                  "runeDesc": "我方单位部署费用+3",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-10_1b",
-                  "runeDesc": "我方单位再部署时间提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-10_2a",
-                  "runeDesc": "泄漏源攻击力提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-10_2b",
-                  "runeDesc": "干员需要花费更长时间消除泄漏源",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-12",
@@ -25093,34 +24147,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-12CM",
-              "operation": "险地17-12",
+              "id": "17-12",
+              "operation": "17-12",
               "levelId": "obt/main/level_main_17-11",
               "name": "初次握手",
               "description": "穿越谎言，穿越炮火，将你们的双手紧紧交握。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n“里霍”生命值大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-11_1a",
-                  "runeDesc": "实验样本A-000生命值提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-11_1b",
-                  "runeDesc": "实验样本A-000攻击力提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-11_2a",
-                  "runeDesc": "“鲁塞尔卡”移动速度提升",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-11_2b",
-                  "runeDesc": "“鲁塞尔卡”攻击力提升",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-13",
@@ -25131,34 +24163,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-13CM",
-              "operation": "险地17-13",
+              "id": "17-13",
+              "operation": "17-13",
               "levelId": "obt/main/level_main_17-12",
               "name": "并非独行",
               "description": "我与你呼吸同一片天与地，捱过同样的日与夜。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n我方单位攻击力降低",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-12_1a",
-                  "runeDesc": "所有敌人重量增加1个等级",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-12_1b",
-                  "runeDesc": "所有敌人生命值提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-12_2a",
-                  "runeDesc": "可携带干员数降低至7",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-12_2b",
-                  "runeDesc": "可同时部署单位数-3",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-14",
@@ -25177,34 +24187,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-15CM",
-              "operation": "险地17-15",
+              "id": "17-15",
+              "operation": "17-15",
               "levelId": "obt/main/level_main_17-14",
               "name": "人的价值",
               "description": "堕落，却仍值得拯救。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n乌萨斯战争术师生命值大幅提升",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-14_1a",
-                  "runeDesc": "乌萨斯战争术师偷取的攻击力提升",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-14_1b",
-                  "runeDesc": "乌萨斯战争术师携带护盾时的防御力与法术抗性提升",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-14_2a",
-                  "runeDesc": "乌萨斯战争术师的等待时间减少",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-14_2b",
-                  "runeDesc": "出现额外乌萨斯战争术师",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-16",
@@ -25223,34 +24211,12 @@
               "hasChallenge": false
             },
             {
-              "id": "17-17CM",
-              "operation": "险地17-17",
+              "id": "17-17",
+              "operation": "17-17",
               "levelId": "obt/main/level_main_17-16",
               "name": "不曾怀疑",
               "description": "抛弃所有关于“我们为何至此”的论调，只去关注那个事实：现在，我们已然在此。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n初始出现的敌人有所不同",
-              "hasChallenge": false,
-              "sandTable": [
-                {
-                  "runeId": "main_17-16_1a",
-                  "runeDesc": "医疗和术师干员的部署费用变为3倍",
-                  "runeKey": "rune_level1_1"
-                },
-                {
-                  "runeId": "main_17-16_1b",
-                  "runeDesc": "狙击和特种干员的部署费用变为3倍",
-                  "runeKey": "rune_level1_2"
-                },
-                {
-                  "runeId": "main_17-16_2a",
-                  "runeDesc": "战场左边2个高台位置变为不可部署",
-                  "runeKey": "rune_level2_1"
-                },
-                {
-                  "runeId": "main_17-16_2b",
-                  "runeDesc": "战场右边3个高台位置变为不可部署",
-                  "runeKey": "rune_level2_2"
-                }
-              ]
+              "hasChallenge": false
             },
             {
               "id": "17-18",
@@ -25456,304 +24422,7 @@
     {
       "type": "剿灭作战",
       "stage": true,
-      "childNodes": [
-        {
-          "id": "camp_01",
-          "operation": "乌萨斯 切尔诺伯格",
-          "name": "",
-          "description": "剿灭切尔诺伯格城的大量整合运动破坏分子。小心在该区域巡逻的整合运动干部。\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_01",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_02",
-          "operation": "炎国 龙门外环",
-          "name": "",
-          "description": "剿灭潜伏在龙门外环的整合运动危险分子，保证龙门的安全不会受到任何威胁。\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_02",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_03",
-          "operation": "炎国 龙门市区",
-          "name": "",
-          "description": "剿灭攻入龙门市区的整合运动武装分子，夺回地区主动权。\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_03",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_01",
-          "operation": "卡西米尔 大骑士领郊外",
-          "name": "",
-          "description": "卡西米尔商业联合会筹划了这场大型竞技表演赛。作为防守方，罗德岛需要活用赞助无人机以应对各大骑士团的精锐。\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_r_01",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_02",
-          "operation": "乌萨斯 北原冰封废城",
-          "name": "",
-          "description": "成建制的整合运动游击队潜藏在乌萨斯冰原上的废弃移动城市。准备好防寒措施，只有这样，才有胜利的希望。\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_r_02",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_03",
-          "operation": "乌萨斯 废弃矿区",
-          "name": "",
-          "description": "乌萨斯的偏远矿坑，感染者纠察队正在此地搜索感染者。请借助矿区的复杂地形，为感染者撤离争取时间。\\n<@lv.rem><特殊条件></>部署费用不会自然回复，拯救乌萨斯平民失败扣除1歼灭数",
-          "levelId": "obt/campaign/level_camp_r_03",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_04",
-          "operation": "汐斯塔 潮没海滨",
-          "name": "",
-          "description": "汐斯塔海滩上毫不起眼的一小块海滩，此时正被西西里人和暴徒占据。请熟练运用汐斯塔市提供的指挥终端，尽快驱逐他们。\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_r_04",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_05",
-          "operation": "伊比利亚 积水潮窟",
-          "name": "",
-          "description": "海浪涌动下，海嗣们正在洞窟中蠢蠢欲动，请借助洞中残留的伊比利亚器械，彻底清除海嗣。\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_r_05",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_06",
-          "operation": "萨尔贡 长泉镇郊野",
-          "name": "",
-          "description": "“瞭望塔33号”事件后，部分“红标”雇佣兵控制残余畸变生物躲过了罗德岛的搜查，如果这些生物流窜至其他地区，后果不堪设想。请彻底消灭他们。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><沙尘暴></>暴露在沙尘暴中会使我方单位攻击力降低、持续流失生命值、再部署时间延长，使敌方单位移动速度降低",
-          "levelId": "obt/campaign/level_camp_r_06",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_07",
-          "operation": "玻利瓦尔 多索雷斯换水口",
-          "name": "",
-          "description": "坎黛拉女士最近购入了两台莱塔尼亚“留声机”，她希望罗德岛能配合多索雷斯护卫队进行演习，测试一下“留声机”对于关键地点的防卫效果。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><\"留声机\"></>我方与敌方可夺取控制权，激活后对敌方造成法术伤害，并可治疗友方单位",
-          "levelId": "obt/campaign/level_camp_r_07",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_08",
-          "operation": "哥伦比亚 南方监狱",
-          "name": "",
-          "description": "从曼斯菲尔德监狱转来的囚犯杰斯顿煽动其他囚犯集体越狱，当地叙拉古帮派也闻风而动前来协助。请罗德岛干员立刻介入，操控禁锢装置平息事端。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><禁锢装置></>禁锢作用范围内已解放的敌人",
-          "levelId": "obt/campaign/level_camp_r_08",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_09",
-          "operation": "维多利亚 小丘郡郊野",
-          "name": "",
-          "description": "在接受了维多利亚官方委托后，罗德岛着手应对出现在小丘郡周边的鬼魂部队。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><破碎支柱></>可以被相邻干员击倒，对倒下方向的两格造成真实伤害并生成阻挡路线的废墟",
-          "levelId": "obt/campaign/level_camp_r_09",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_10",
-          "operation": "卡西米尔 黑夜锦标秀",
-          "name": "",
-          "description": "卡西米尔某公司策划了一期别开生面的“综艺”节目，在光源不足的环境下，参赛团体需要应对一波波骑士团成员的进攻以获得最终的大奖。对方向罗德岛发出了邀请函。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><城市霓虹></>可以提供初始视野，使用后视野范围扩大",
-          "levelId": "obt/campaign/level_camp_r_10",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_11",
-          "operation": "炎国 盘桓蜀道",
-          "name": "",
-          "description": "那些形态各异的器物们，复现于漫漫山道，它们是在寻找那只赋予了它们智识，后来跌入云间山外的酒盏吗？炎国相关机构向罗德岛发来了协助处理的请求。\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_r_11",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_12",
-          "operation": "拉特兰 巧克力大街",
-          "name": "",
-          "description": "万国峰会结束后，并未跟随先导离开的寻路者们滞留圣城，试图以自己的方式重证拉特兰的信仰。他们在司提望区的商业街引发骚乱，公证所向罗德岛发来了协助平息事端的请求。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><“冰淇淋机”></>我方与敌方可夺取控制权，激活后回复周围友方单位技力",
-          "levelId": "obt/campaign/level_camp_r_12",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_13",
-          "operation": "伊比利亚 昏黑造船厂",
-          "name": "",
-          "description": "时至今日，曾经用以制造愚人号等重要舰船的造船厂也成了恐鱼的巢穴。为了抢救出一艘尚可使用的黄金时代主力舰，审判庭向罗德岛发来了协助清除恐鱼的请求。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><圣徒之手·清理模式></>向部署方向弹射“圣徒之手”，伤害并晕眩碰撞到的敌人，清除移动路径沿途的溟痕",
-          "levelId": "obt/campaign/level_camp_r_13",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_14",
-          "operation": "哥伦比亚 实验基地机库",
-          "name": "",
-          "description": "359号实验基地的清理工作正在进行，原本存放在机库的实验动力甲此时因不明原因突然恢复行动。在场的罗德岛干员需要迅速处理介入并平息事端。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><R系列动力装甲></>吸收周围实验产物回复技力，技力满时激活",
-          "levelId": "obt/campaign/level_camp_r_14",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_15",
-          "operation": "炎国 龙门商业街",
-          "name": "",
-          "description": "在鼠王的授意之下，当地叙拉古帮派联络了一些雇佣兵，准备在安魂节期间为这座城市带来欢乐，但在此之前，他们需要与罗德岛干员进行排练以确保不会伤到市民。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><可移动战术机库></>根据需要可随时发射无人机支援敌方佣兵小队作战\\n<@lv.rem><指挥终端></>被摧毁时扣1点关卡生命值\\n",
-          "levelId": "obt/campaign/level_camp_r_15",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_16",
-          "operation": "莱塔尼亚 休止符街道",
-          "name": "",
-          "description": "一位知名音乐家将在社区举办公益音乐会，情报显示有闹事者混入人群之中，假扮巫王残党企图引发骚乱。负责现场安保的罗德岛干员需要迅速行动，保障音乐会的顺利举行。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><废能干扰></>技力自然回复速度下降\\n<@lv.item><重整束流></>恢复处于其中的我方干员技力自然回复速度",
-          "levelId": "obt/campaign/level_camp_r_16",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_17",
-          "operation": "维多利亚 灰暗泥沼",
-          "name": "",
-          "description": "一把唤作“怨恨”的火焰，投入芜杂蔓延的芦苇丛中，灰烬紧追着跋涉于故土的人们。收到了他们发出的救援请求，罗德岛绝不会坐视不顾。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><沼泽地段></>置于其中的干员攻击速度逐渐降低，经过的敌人攻击速度和移动速度逐渐降低\\n<@lv.item><芦苇丛></>置于其中的干员获得\"迷彩\"",
-          "levelId": "obt/campaign/level_camp_r_17",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_18",
-          "operation": "萨尔贡 “特制小水坑”",
-          "name": "",
-          "description": "想念“大水坑”的杜林们在地表修建了新的水上游乐设施，阿卡胡拉的部落都收到了参加狂欢的邀请，成箱的酒精饮料正被送往狂欢现场......罗德岛，拜托了，帮帮忙维持秩序吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_r_18",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_19",
-          "operation": "维多利亚 腐烂荒野",
-          "name": "",
-          "description": "食腐者的大军在田地里肆意吞食，肥沃的田地最终也会成为无用的荒野。若有可能，请分派一支小队击退他们吧，这至少能让沉沦于漫长折磨的伦蒂尼姆人感受到一丝希望。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><汲营枯枝></>被摧毁或关卡结束时产生食腐使徒",
-          "levelId": "obt/campaign/level_camp_r_19",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_20",
-          "operation": "炎国 千嶂边城",
-          "name": "",
-          "description": "游荡的流寇恶匪再度纠集起强大的兵力，这一次他们的目标是防备相对薄弱的山隘关塞。若此关失守，黎民难逃涂炭之危。在玉门的援军赶到前，请您施以援手吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><玉门天灾工事></>置于其中的单位对地面单位造成的伤害提升，受到来自地面单位的伤害降低\\n<@lv.item><城防路障></>可以阻挡多名敌人",
-          "levelId": "obt/campaign/level_camp_r_20",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_21",
-          "operation": "汐斯塔 新旅店大道",
-          "name": "",
-          "description": "游人们从未在此驻留，却带走了这里的歌谣与美酒。他们还想带走那些清软蓬茸的梦，可梦已在昨日的晚风中消融。看到那些毛绒绒生物了吗？再一次，一起来抓住它们吧。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><景观喷泉></>站在周围的单位不受蒸汽影响，攻击时可以产生纯白水汽\\n<@lv.item><水汽汽水瓶></>被击破时在周围产生纯白水汽",
-          "levelId": "obt/campaign/level_camp_r_21",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_22",
-          "operation": "哥伦比亚 “离心率”实验室",
-          "name": "",
-          "description": "重力，视野，道途，一切都飘忽不定，弧光在命运的十字路口架起桥梁。在与大地不即不离的地方，一同跨越怯懦与短视吧。我们铭记，我们依恋，我们义无反顾地向前。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><重力感应></>存在重力感应机关与“行星碎屑”：在轨道上随重力滑动，阻挡路线，对经过的单位造成物理伤害，可被周围4格我方推动。",
-          "levelId": "obt/campaign/level_camp_r_22",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_23",
-          "operation": "维多利亚 燃烧街区",
-          "name": "",
-          "description": "这不仅仅是他们的战争，也是我们的战争！夺回伦蒂尼姆，从夺回每一个记录了我们回忆的房间、路口还有街区开始。前进，前进！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><伦蒂尼姆城防副炮></>能量充满时，对场上阻挡数最高的我方单位周围造成无视敌我的大量真实伤害",
-          "levelId": "obt/campaign/level_camp_r_23",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_24",
-          "operation": "谢拉格 冰封雪谷",
-          "name": "",
-          "description": "风雪，供暖器，冰封的驮兽。罗德岛，访问团，谢拉格的雪谷。在冰湖上未能尽兴的人们，相约在无人处进行一场痛快淋漓的对决。只可惜，打搅了驮兽们的好梦。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><紧急供暖器></>可以使周围部署的干员免疫环境“封冻”效果",
-          "levelId": "obt/campaign/level_camp_r_24",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_25",
-          "operation": "哥伦比亚 66号航道",
-          "name": "",
-          "description": "一条曾经满载拓荒者和希望的航道，向西，再向西。时过境迁，过往的承诺都已落空，承载期许的设施也已荒废，只剩下剿灭敌人的邀请在电波中回荡。\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><废热喷口></>造成无视敌我的法术伤害并减速敌人，但会使敌人能量增加",
-          "levelId": "obt/campaign/level_camp_r_25",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_26",
-          "operation": "炎国 壬午号水稻田",
-          "name": "",
-          "description": "百亩农田，稻谷飘香，亦是农人消除饥荒的梦想。残存的害兽再次来袭，病害行将污染庄稼。请罗德岛施以援手，守护职农们辛苦耕作的成果吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><田地></>根据病害程度使部署其上的干员恢复生命/受到伤害",
-          "levelId": "obt/campaign/level_camp_r_26",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_27",
-          "operation": "莱塔尼亚 选帝侯广场",
-          "name": "",
-          "description": "“赫尔昏佐伦的余音”，他们仍欲延续巫王的旋律。演奏吧，来自罗德岛的救援队，用属于你们的旋律盖过那些混乱的、怨恨的、偏执的音符。广场上本应能看到最美的夕阳。\\n<@lv.rem><特殊条件>部署费用不会自然回复</>\\n<@lv.item><调谐节点></>受击回复，乐曲变奏中开启可以切换变奏，并使我方获得短暂增益效果",
-          "levelId": "obt/campaign/level_camp_r_27",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_28",
-          "operation": "萨尔贡 大巴扎",
-          "name": "",
-          "description": "一群胆大包天的沙盗闯入了博物馆，他们误触机关，居然使得沉睡的展品们苏醒了过来。城里现在一片混乱，快让街道恢复原本的秩序吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复",
-          "levelId": "obt/campaign/level_camp_r_28",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_29",
-          "operation": "伊比利亚 鳞骸盐漠 ",
-          "name": "",
-          "description": "寻找黄金时代遗物的商队误闯了盐鳞的巢穴，凶暴的盐鳞将他们围困在盐漠中，不怀好意的海盗们也正驾驶着盐船逼近。向罗德岛求援的信号不停催促，即刻启航前往吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><盐漠></>经过的敌人移动速度降低，停留一段时间后会摔落至远处直接被击倒\\n<@lv.item><盐坨子炮></>周期性发射炮弹造成物理溅射伤害，可以将周围1名重量小于等于3的地面敌人传送至爆炸中心",
-          "levelId": "obt/campaign/level_camp_r_29",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_30",
-          "operation": "阿戈尔 暗流巢窟 ",
-          "name": "",
-          "description": "实验室投放的信标侦测到了紊乱的洋流，海嗣正从巢穴中蔓延而出，逐渐将整片海盆淹没。潜入幽邃的深渊，矫正这股暗流吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><赘生甲壳></>可部署高台干员\\n<@lv.item><航道信标></>需要高台单位充能；开启后使我方单位获得灼燃损伤能力\\n<@lv.item><小帮手></>可清除<赘生甲壳>和<溟痕>",
-          "levelId": "obt/campaign/level_camp_r_30",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_31",
-          "operation": "卡兹戴尔 炽灼车间",
-          "name": "",
-          "description": "散发着灼人热浪的熔炼车间里涌入了大量极端分子，他们正在工厂中肆意破坏，一旦放任设施被毁后果将不堪设想。突破热能的阻隔，让车间恢复正常运转吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><接驳地块></>初始不可部署干员，需要周围存在其他干员进行协助",
-          "levelId": "obt/campaign/level_camp_r_31",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_32",
-          "operation": "炎国 朱墙食府",
-          "name": "",
-          "description": "桌上的老窖散发香气，锅中的菜肴聚集精华，然而被美味吸引过来的不只是客人，还有一群可怖的造物。阻止它们闯进后厨，守住这道人间烟火吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><火灶></>召唤“人间烟火”对沿途所有敌方单位造成真实伤害。\\n<@lv.item><废弃火灶></>召唤“饮露餐风”对所有沿途我方单位造成真实伤害。",
-          "levelId": "obt/campaign/level_camp_r_32",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_33",
-          "operation": "拉特兰 默祷圣祠",
-          "name": "",
-          "description": "圣堂之外一片安宁，但这并不意味着和平。改写未来的生命正在巨构中孕育，被赐福的存在将遍布整片大地。在那所谓的福祉降临世间之前，停下这场终将抵达静滞的朝圣！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.rem><入梦砖></>置于其中的干员会立刻被拖入美梦中\\n<@lv.item><扮演者></>叫醒后以各种方式协助战斗",
-          "levelId": "obt/campaign/level_camp_r_33",
-          "hasChallenge": false
-        },
-        {
-          "id": "camp_r_34",
-          "operation": "米诺斯 灰石剧场",
-          "name": "",
-          "description": "米诺斯的英雄曾带领战士们在绝境中逆转颓势，今日的演出正是为了复现那场传奇的战斗。米诺斯人即便在演出里也会倾尽全力，准备好唱响新的英雄颂歌！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><拘谨></>干员施放技能所需技力提升\\n<@lv.item><喷泉水池></>可被治疗，相连的所有喷泉水池满后使相邻地块“花香弥散”，使干员和敌人“入戏”\\n<@lv.item><入戏></>干员会快速回复技力并周期性召唤“英雄的呼唤”，敌人会降低命中率和移动速度",
-          "levelId": "obt/campaign/level_camp_r_34",
-          "hasChallenge": false
-        }
-      ]
+      "childNodes": []
     }
   ]
 }
