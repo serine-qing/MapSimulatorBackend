@@ -24669,12 +24669,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-2",
-              "operation": "17-2",
+              "id": "17-2CM",
+              "operation": "险地17-2",
               "levelId": "obt/main/level_main_17-01",
               "name": "救赎迟来",
               "description": "睁眼，看向日光。直到它灼痛眼睛，直到它向你靠近。\\n<@lv.fs>附加条件：</>\\n我方单位防御力降低",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-01_1a",
+                  "runeDesc": "实验样本F-009生命值提升",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-01_1b",
+                  "runeDesc": "实验样本F-009攻击力提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-01_2a",
+                  "runeDesc": "实验样本R-044生命值提升",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-01_2b",
+                  "runeDesc": "实验样本R-044攻击范围提升",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-3",
@@ -24685,12 +24707,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-3",
-              "operation": "17-3",
+              "id": "17-3CM",
+              "operation": "险地17-3",
               "levelId": "obt/main/level_main_17-02",
               "name": "良心之刺",
               "description": "不处理便会疼痛，拔出来便会空落。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n我方单位最大生命值降低",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-02_1a",
+                  "runeDesc": "异种菌生命值提升",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-02_1b",
+                  "runeDesc": "异种菌充能效率提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-02_2a",
+                  "runeDesc": "异种菌攻击力提升",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-02_2b",
+                  "runeDesc": "泄漏源攻击力提升",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-4",
@@ -24701,12 +24745,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-4",
-              "operation": "17-4",
+              "id": "17-4CM",
+              "operation": "险地17-4",
               "levelId": "obt/main/level_main_17-03",
               "name": "沉默众生",
               "description": "举起手中的斧头，却只是无言地割去园中的荨麻。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n我方单位攻击力降低",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-03_1a",
+                  "runeDesc": "破石草生命值提升",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-03_1b",
+                  "runeDesc": "破石草防御力提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-03_2a",
+                  "runeDesc": "出现额外的破石草",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-03_2b",
+                  "runeDesc": "破石草的重量增加3个等级",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-5",
@@ -24717,12 +24783,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-5",
-              "operation": "17-5",
+              "id": "17-5CM",
+              "operation": "险地17-5",
               "levelId": "obt/main/level_main_17-04",
               "name": "不过空壳",
               "description": "再听听吧，听那些精妙的言辞，和无需移情的伪饰。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n出现额外敌人",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-04_1a",
+                  "runeDesc": "初始出现额外的泄漏源",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-04_1b",
+                  "runeDesc": "泄漏源攻击力提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-04_2a",
+                  "runeDesc": "实验样本A-000生命值提升",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-04_2b",
+                  "runeDesc": "狙击和术师干员的部署费用变为3倍",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-6",
@@ -24733,12 +24821,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-6",
-              "operation": "17-6",
+              "id": "17-6CM",
+              "operation": "险地17-6",
               "levelId": "obt/main/level_main_17-05",
               "name": "风波暗涌",
               "description": "水在沸腾，命运在翻滚。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n出现额外泄漏源",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-05_1a",
+                  "runeDesc": "实验样本A-000移动速度提升",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-05_1b",
+                  "runeDesc": "破石草生命值提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-05_2a",
+                  "runeDesc": "实验样本A-000攻击力提升",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-05_2b",
+                  "runeDesc": "我方单位阻挡数-1",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-7",
@@ -24749,12 +24859,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-7",
-              "operation": "17-7",
+              "id": "17-7CM",
+              "operation": "险地17-7",
               "levelId": "obt/main/level_main_17-06",
               "name": "理性失衡",
               "description": "它所致的轰塌，只倒向对此一无所知的人们。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n三生花生命值大幅提升",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-06_1a",
+                  "runeDesc": "初始出现额外三生花",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-06_1b",
+                  "runeDesc": "后续出现额外三生花，且数量更多",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-06_2a",
+                  "runeDesc": "三生花受到泄漏源影响后，受到攻击时造成的伤害提升",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-06_2b",
+                  "runeDesc": "三生花受到泄漏源影响后，受到攻击时造成的伤害溅射范围提升",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-8",
@@ -24765,12 +24897,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-8",
-              "operation": "17-8",
+              "id": "17-8CM",
+              "operation": "险地17-8",
               "levelId": "obt/main/level_main_17-07",
               "name": "历史洪流",
               "description": "沉睡者继续沉睡，而站在木板上的人，眺望着远去的故乡。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.item><障碍物></>部署以后可以阻挡敌人的行进路线\\n<@lv.fs>附加条件：</>\\n禁止部署重装干员",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-07_1a",
+                  "runeDesc": "提供的障碍物数量大幅减少",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-07_1b",
+                  "runeDesc": "“希希加”攻击力提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-07_2a",
+                  "runeDesc": "出现额外“希希加”",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-07_2b",
+                  "runeDesc": "“希希加”生命值提升",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-9",
@@ -24781,12 +24935,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-9",
-              "operation": "17-9",
+              "id": "17-9CM",
+              "operation": "险地17-9",
               "levelId": "obt/main/level_main_17-08",
               "name": "永不祈祷",
               "description": "摘下它。摘下它？摘下它！\\n<@lv.item><活性源石></>部署于其上的我军和经过的敌军持续受到伤害，但攻击力和攻速大幅度提升\\n<@lv.fs>附加条件：</>\\n出现额外的“里霍”",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-08_1a",
+                  "runeDesc": "出现额外三生花",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-08_1b",
+                  "runeDesc": "出现额外“希希加”",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-08_2a",
+                  "runeDesc": "战场下方3个高台位置变为不可部署",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-08_2b",
+                  "runeDesc": "战场中间2个高台位置变为不可部署",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-10",
@@ -24797,12 +24973,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-10",
-              "operation": "17-10",
+              "id": "17-10CM",
+              "operation": "险地17-10",
               "levelId": "obt/main/level_main_17-09",
               "name": "爱的尺度",
               "description": "只需要张开手，便无所不有。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n出现额外“鲁塞尔卡”",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-09_1a",
+                  "runeDesc": "“鲁塞尔卡”移动速度提升",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-09_1b",
+                  "runeDesc": "“里霍”生命值提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-09_2a",
+                  "runeDesc": "费用自然回复速率降低",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-09_2b",
+                  "runeDesc": "“鲁塞尔卡”攻击力提升",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-11",
@@ -24813,12 +25011,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-11",
-              "operation": "17-11",
+              "id": "17-11CM",
+              "operation": "险地17-11",
               "levelId": "obt/main/level_main_17-10",
               "name": "孤寂生地",
               "description": "你在狭小的庇护所中默然念道：这不是、不是我的战争。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n我方单位最大生命值降低",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-10_1a",
+                  "runeDesc": "我方单位部署费用+3",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-10_1b",
+                  "runeDesc": "我方单位再部署时间提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-10_2a",
+                  "runeDesc": "泄漏源攻击力提升",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-10_2b",
+                  "runeDesc": "干员需要花费更长时间消除泄漏源",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-12",
@@ -24829,12 +25049,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-12",
-              "operation": "17-12",
+              "id": "17-12CM",
+              "operation": "险地17-12",
               "levelId": "obt/main/level_main_17-11",
               "name": "初次握手",
               "description": "穿越谎言，穿越炮火，将你们的双手紧紧交握。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n“里霍”生命值大幅提升",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-11_1a",
+                  "runeDesc": "实验样本A-000生命值提升",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-11_1b",
+                  "runeDesc": "实验样本A-000攻击力提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-11_2a",
+                  "runeDesc": "“鲁塞尔卡”移动速度提升",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-11_2b",
+                  "runeDesc": "“鲁塞尔卡”攻击力提升",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-13",
@@ -24845,12 +25087,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-13",
-              "operation": "17-13",
+              "id": "17-13CM",
+              "operation": "险地17-13",
               "levelId": "obt/main/level_main_17-12",
               "name": "并非独行",
               "description": "我与你呼吸同一片天与地，捱过同样的日与夜。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n我方单位攻击力降低",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-12_1a",
+                  "runeDesc": "所有敌人重量增加1个等级",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-12_1b",
+                  "runeDesc": "所有敌人生命值提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-12_2a",
+                  "runeDesc": "可携带干员数降低至7",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-12_2b",
+                  "runeDesc": "可同时部署单位数-3",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-14",
@@ -24869,12 +25133,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-15",
-              "operation": "17-15",
+              "id": "17-15CM",
+              "operation": "险地17-15",
               "levelId": "obt/main/level_main_17-14",
               "name": "人的价值",
               "description": "堕落，却仍值得拯救。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n乌萨斯战争术师生命值大幅提升",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-14_1a",
+                  "runeDesc": "乌萨斯战争术师偷取的攻击力提升",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-14_1b",
+                  "runeDesc": "乌萨斯战争术师携带护盾时的防御力与法术抗性提升",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-14_2a",
+                  "runeDesc": "乌萨斯战争术师的等待时间减少",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-14_2b",
+                  "runeDesc": "出现额外乌萨斯战争术师",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-16",
@@ -24893,12 +25179,34 @@
               "hasChallenge": false
             },
             {
-              "id": "17-17",
-              "operation": "17-17",
+              "id": "17-17CM",
+              "operation": "险地17-17",
               "levelId": "obt/main/level_main_17-16",
               "name": "不曾怀疑",
               "description": "抛弃所有关于“我们为何至此”的论调，只去关注那个事实：现在，我们已然在此。\\n<@lv.item><泄漏标记></>每过一段时间，随机选取场上一个可部署的地面位置召唤一个泄漏源\\n<@lv.fs>附加条件：</>\\n初始出现的敌人有所不同",
-              "hasChallenge": false
+              "hasChallenge": false,
+              "sandTable": [
+                {
+                  "runeId": "main_17-16_1a",
+                  "runeDesc": "医疗和术师干员的部署费用变为3倍",
+                  "runeKey": "rune_level1_1"
+                },
+                {
+                  "runeId": "main_17-16_1b",
+                  "runeDesc": "狙击和特种干员的部署费用变为3倍",
+                  "runeKey": "rune_level1_2"
+                },
+                {
+                  "runeId": "main_17-16_2a",
+                  "runeDesc": "战场左边2个高台位置变为不可部署",
+                  "runeKey": "rune_level2_1"
+                },
+                {
+                  "runeId": "main_17-16_2b",
+                  "runeDesc": "战场右边3个高台位置变为不可部署",
+                  "runeKey": "rune_level2_2"
+                }
+              ]
             },
             {
               "id": "17-18",
@@ -25359,6 +25667,46 @@
           "name": "",
           "description": "황금시대의 유물을 찾던 카라반이 실수로 염린의 둥지에 들어갔다. 사막에서 흉포한 염린들에게 포위되어 버린 와중에, 불순한 의도를 품은 해적들 또한 소금배를 몰고 카라반에게 다가오고 있다. 지금, 로도스 아일랜드를 향한 구조 요청이 빗발치고 있다. 즉시 출발하도록 하자!\n<@lv.rem><특수 조건></> 배치 코스트가 자동으로 회복되지 않음\n<@lv.item><소금 사막></> 지나가는 적의 이동 속도 감소, 일정 시간 머무르면 먼 곳으로 떨어져 바로 쓰러짐\n<@lv.item><염괴포></> 포탄을 발사해 물리 스플래시 대미지를 입히며, 무게 등급이 3 이하인 지상의 적 1명을 폭발 중심으로 전송",
           "levelId": "obt/campaign/level_camp_r_29",
+          "hasChallenge": false
+        },
+        {
+          "id": "camp_r_30",
+          "operation": "阿戈尔 暗流巢窟 ",
+          "name": "",
+          "description": "实验室投放的信标侦测到了紊乱的洋流，海嗣正从巢穴中蔓延而出，逐渐将整片海盆淹没。潜入幽邃的深渊，矫正这股暗流吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><赘生甲壳></>可部署高台干员\\n<@lv.item><航道信标></>需要高台单位充能；开启后使我方单位获得灼燃损伤能力\\n<@lv.item><小帮手></>可清除<赘生甲壳>和<溟痕>",
+          "levelId": "obt/campaign/level_camp_r_30",
+          "hasChallenge": false
+        },
+        {
+          "id": "camp_r_31",
+          "operation": "卡兹戴尔 炽灼车间",
+          "name": "",
+          "description": "散发着灼人热浪的熔炼车间里涌入了大量极端分子，他们正在工厂中肆意破坏，一旦放任设施被毁后果将不堪设想。突破热能的阻隔，让车间恢复正常运转吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><接驳地块></>初始不可部署干员，需要周围存在其他干员进行协助",
+          "levelId": "obt/campaign/level_camp_r_31",
+          "hasChallenge": false
+        },
+        {
+          "id": "camp_r_32",
+          "operation": "炎国 朱墙食府",
+          "name": "",
+          "description": "桌上的老窖散发香气，锅中的菜肴聚集精华，然而被美味吸引过来的不只是客人，还有一群可怖的造物。阻止它们闯进后厨，守住这道人间烟火吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><火灶></>召唤“人间烟火”对沿途所有敌方单位造成真实伤害。\\n<@lv.item><废弃火灶></>召唤“饮露餐风”对所有沿途我方单位造成真实伤害。",
+          "levelId": "obt/campaign/level_camp_r_32",
+          "hasChallenge": false
+        },
+        {
+          "id": "camp_r_33",
+          "operation": "拉特兰 默祷圣祠",
+          "name": "",
+          "description": "圣堂之外一片安宁，但这并不意味着和平。改写未来的生命正在巨构中孕育，被赐福的存在将遍布整片大地。在那所谓的福祉降临世间之前，停下这场终将抵达静滞的朝圣！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.rem><入梦砖></>置于其中的干员会立刻被拖入美梦中\\n<@lv.item><扮演者></>叫醒后以各种方式协助战斗",
+          "levelId": "obt/campaign/level_camp_r_33",
+          "hasChallenge": false
+        },
+        {
+          "id": "camp_r_34",
+          "operation": "米诺斯 灰石剧场",
+          "name": "",
+          "description": "米诺斯的英雄曾带领战士们在绝境中逆转颓势，今日的演出正是为了复现那场传奇的战斗。米诺斯人即便在演出里也会倾尽全力，准备好唱响新的英雄颂歌！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><拘谨></>干员施放技能所需技力提升\\n<@lv.item><喷泉水池></>可被治疗，相连的所有喷泉水池满后使相邻地块“花香弥散”，使干员和敌人“入戏”\\n<@lv.item><入戏></>干员会快速回复技力并周期性召唤“英雄的呼唤”，敌人会降低命中率和移动速度",
+          "levelId": "obt/campaign/level_camp_r_34",
           "hasChallenge": false
         }
       ]
